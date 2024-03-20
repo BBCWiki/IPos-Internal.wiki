@@ -1,26 +1,26 @@
-1. Open **MageUI.exe**
+# Istruzioni per l'Aggiornamento dell'Applicazione con MageUI
 
-   - For PC with Visual Studio:
+1. Apri **MageUI.exe**
+   - For PC with VS:
      ```
      C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\mageui.exe
      ```
-   - For other PCs:
-     Download from the Internet 
+   - For other PCs: 
+     
+     Download from Internet 
 
 2. **Edit customer's Deployment Manifest**
-   
-- Open deployment manifest specific for the environment to Update `Ipos-<Customer>-<Environment>.application` (with Drag and drop on `MageUI`)
+   - pen deployment manifest specific for the environment to Update: Ipos-<Customer>-<Environment>.application (with Drag and drop on MageUI)
 
-3. `Save` and sign with certificate 
-   
-- Press `CTRL-S` to Save. In the SigninOptions press "..." and select the certificate `StorEvoShopXXXXXX.pfx` found in the release root
+3. ** Save and sign with certificate **
+   - Press CTRL-S to Save. In the SigninOptions press "..." and select the certificate "StorEvoShopXXXXXX.pfx" found in the release root
 
-4. Update Application Manifest
-   - Go to *[Application Reference]* list option and "Select Manifest". 
-   - Choose the *Ipos.exe.manifest* from the folder relative to the version to be updated
-   - Go to *[Name]* list option and update the Version in General by setting the version to install (see in Application Reference)
+4. **Update Application Manifest**
+   - Vai alla lista *[Riferimento Applicazione]* e seleziona "Seleziona Manifesto". 
+   - Scegli il *Ipos.exe.manifest* dalla cartella relativa alla versione da aggiornare
+   - Vai alla lista *[Nome]* e aggiorna la Versione in Generale impostando la versione da installare (vedi nel Riferimento Applicazione)
 
-5. Save and resign (same as step 3)
+5. **Salva e Rifirma** (Stesso procedimento del Passaggio 3)
 
-(Optional) Run installation 
-   - Open and close **IPOS** 2 times and check that the version is updated
+**(Opzionale) Esegui l'Installazione**
+   - Apri e chiudi **IPOS** 2 volte e controlla che la versione sia aggiornata
