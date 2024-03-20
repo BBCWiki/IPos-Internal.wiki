@@ -20,23 +20,27 @@
 
    - Press CTRL-S to `Save`. In the SigninOptions press "..." and select the certificate "StorEvoShopXXXXXX.pfx" found in the release root
 
-![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/a5415b1e-2974-4377-b734-45b83ea54615)
+![IPOSapplication](https://github.com/BBCWiki/IPos/assets/164161230/804cac28-5144-420f-9ecf-a9266dfb5122)
+
+![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/9e5c71c2-370e-4be3-882e-bbcfe3477855)
 
 4. **Update Application Manifest**
    
 - Go to [Application Reference] list option and "Select Manifest".  
 
-![Screenshot 2024-03-20 121436](https://github.com/BBCWiki/IPos/assets/164161230/7c1b4f69-34de-4780-847f-a1a8f41c9f6a)
+![Screenshot 2024-03-20 121337](https://github.com/BBCWiki/IPos/assets/164161230/e71a83b9-dc0f-4d43-8b4b-d4d5a974d87b)
 
    - Choose the Ipos.exe.manifest from the folder relative to the version to be updated
 
-![Screenshot 2024-03-20 121452](https://github.com/BBCWiki/IPos/assets/164161230/2f4ae1e3-f755-4ea4-969a-61abc6ba036b)
+![Screenshot 2024-03-20 121415](https://github.com/BBCWiki/IPos/assets/164161230/eed5a03d-9a89-4b5e-8171-e717e845c70b)
 
-   - Go to [Name] list option and update the Version in General by setting the version to install (see in Application Reference)
+![Screenshot 2024-03-20 121436](https://github.com/BBCWiki/IPos/assets/164161230/6f65175e-47ad-4a10-8575-c93e11ddf5d8)
 
+![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/de165de6-0e9c-4f9b-abf8-f30b8e6eb32c)
 
-![Screenshot 2024-03-20 121415](https://github.com/BBCWiki/IPos/assets/164161230/f448707e-1b2b-4374-8a93-f3f21c0ec4e2)
+  - Go to [Name] list option and update the Version in General by setting the version to install (see in Application Reference)
 
+![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/2987bb8b-b0ac-4ecc-8e2c-142df8946539)
 
 5. **Save and resign** (same as step 3)
 
