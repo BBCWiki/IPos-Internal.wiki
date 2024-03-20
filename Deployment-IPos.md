@@ -1,13 +1,15 @@
 # Instructions for Updating the Application with MageUI
 
 1. Open **MageUI.exe**
+   
    - For PC with VS:
      ```
-     C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\mageui.exe
+     C:\Program Files(x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\mageui.exe
      ```
    - For other PCs: 
-     
+   
      Download from Internet 
+
 
 2. Edit customer's **Deployment Manifest**
    - pen deployment manifest specific for the environment to Update: Ipos-<Customer>-<Environment>.application (with Drag and drop on MageUI)
