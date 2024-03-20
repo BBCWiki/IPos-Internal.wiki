@@ -1,4 +1,4 @@
-# Ipos Android Installation Guide
+# Ipos IOS Installation Guide
 
 ## Installing Each Component
 
