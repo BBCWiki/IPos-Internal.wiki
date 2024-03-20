@@ -66,3 +66,31 @@ The Optical Products Form allows users to efficiently retrieve information about
 #### BO
 - **Facit - FACIT - Error Credit Note for BUONO REGALO + Resources → 'Voucher manuale':** Resolved error of credit note for Gift Voucher.
 - **BuyerPlan:** Blocking editing as certified (from the list).
+
+
+
+## Version 1.24.3.0 - Date 15/03/2024
+
+### Distribution feauture rework
+
+- **BO -> Goods Flow -> Incoming Documents -> Distribution Button**
+
+  The "Distribution" feature allows users to distribute merchandise proportionally across multiple stores, with two distribution types:
+     - 'PF' (based on product family) and 'FR' (without product family restrictions).
+     -  After selecting the percentages, users can manually adjust percentages for each store.
+     -  The distribution type cannot be changed from the "Distribution Form", but percentages can be modified.
+     -  After verifying the distribution, users can generate picking lists for each store using the "Generate Picking Lists" button.
+
+## Version 1.24.3.1 - Date 15/03/2024 
+
+### New Features
+
+- **BO -> WorkOrder -> Kit Configurator**
+
+    - Added "Default Service" row type for kit configuration which allows adding a single product as a mandatory item inside the kit.
+    - User will be prompted to add the default service automatically when saving the glasses configurator if not added manually and will add the minimum 
+      quantity required in the kit.
+
+- **Sync in download contact**
+
+    - Download of a contact created in other store than the current one will now download the contact's prescriptions as well.
