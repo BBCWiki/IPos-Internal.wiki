@@ -1,4 +1,3 @@
-
 # Integration and Release Process Guide 
 
 ## Table of Content
