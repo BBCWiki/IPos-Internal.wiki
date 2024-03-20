@@ -81,39 +81,3 @@ Verification of Web Services functionality can be performed using the "CheckIpos
 
 ![CheckIposVisionWebServices](https://github.com/DRainBBC/Semnatura/assets/148052708/bacb6d78-6733-4a7c-881d-f296e7b0ee84)
 
-## 2. Android Application
-
-### 2.1 Compatibility with Web Services
-
-To ensure proper operation, please verify that the current version of the Android application uses at least the Web Services mentioned in the download link of "IposAndroid," available at: "http://portal.sbsoftware.ro/ipos/Android/".
-
-![Portal sb](https://github.com/DRainBBC/Semnatura/assets/148052708/de1dc97b-3608-4600-ae81-61cd01a7eb57)
-
-### 2.2 Latest Application Version
-
-The latest version of the Android application can be found on our internal platform. Access "http://portal.sbsoftware.ro/ipos/Android/".
-
-### 2.3 Installing the Android Application
-
-Download the Android application to the handheld from "http://portal.sbsoftware.ro/ipos/Android/", using the first link available on this page, and initiate the downloaded installer.
-
-### 2.4 Verifying Functionality
-
-Connect to IPOS using "iposadm" as the password and then press the `save` . Finally, the menu will appear as shown in the image below:
-
-![Android settings](https://github.com/DRainBBC/Semnatura/assets/148052708/a52ab702-ce04-4196-8c3b-cb3429457485)
-
-After entering the data into the application interface:
-- **Data Source** : Database the application works on (StoreServer PC IP).
-- **StoreId**: Store Id of the store.
-- **Logistic Mode**: When checked, activates the logistics mode; otherwise, you are in the cash mode.
-- **Cash Register** : Default value 1 (In case there are multiple cash registers in the store, it is incremented).
-
-Press the `Prova` . Finally, the result should be presented in accordance with the image below:
-
-![Connessione stabile](https://github.com/DRainBBC/Semnatura/assets/148052708/1b13fbb4-6f1d-48c0-aed6-579532583850)
-
-In the final step, after authentication with the ID "admin" and the corresponding password, the following interface should open:
-
-![Interface](https://github.com/DRainBBC/Semnatura/assets/148052708/d9d9d338-084f-4632-b552-49fc9bf4043d)
-
