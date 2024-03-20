@@ -12,13 +12,31 @@
 2. Edit customer's **Deployment Manifest**
    - pen deployment manifest specific for the environment to Update: Ipos-<Customer>-<Environment>.application (with Drag and drop on MageUI)
 
+![Mageui](https://github.com/BBCWiki/IPos/assets/164161230/0b314807-51fc-46c4-b138-66ac1b9550aa)
+
+![Releases Test](https://github.com/BBCWiki/IPos/assets/164161230/de14984c-a145-488b-86ab-d03b53a39cf6)
+
 3. **Save and sign with certificate**
+
    - Press CTRL-S to `Save`. In the SigninOptions press "..." and select the certificate "StorEvoShopXXXXXX.pfx" found in the release root
 
+![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/a5415b1e-2974-4377-b734-45b83ea54615)
+
 4. **Update Application Manifest**
-   - Go to [Application Reference] list option and "Select Manifest".  
+   
+- Go to [Application Reference] list option and "Select Manifest".  
+
+![Screenshot 2024-03-20 121436](https://github.com/BBCWiki/IPos/assets/164161230/7c1b4f69-34de-4780-847f-a1a8f41c9f6a)
+
    - Choose the Ipos.exe.manifest from the folder relative to the version to be updated
+
+![Screenshot 2024-03-20 121452](https://github.com/BBCWiki/IPos/assets/164161230/2f4ae1e3-f755-4ea4-969a-61abc6ba036b)
+
    - Go to [Name] list option and update the Version in General by setting the version to install (see in Application Reference)
+
+
+![Screenshot 2024-03-20 121415](https://github.com/BBCWiki/IPos/assets/164161230/f448707e-1b2b-4374-8a93-f3f21c0ec4e2)
+
 
 5. **Save and resign** (same as step 3)
 
