@@ -1,4 +1,4 @@
-# Ipos IOS Installation Guide
+# Ipos iOS Installation Guide
 
 ## Installing Each Component
 
