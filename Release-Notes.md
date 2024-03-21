@@ -75,7 +75,8 @@ The Optical Products Form allows users to efficiently retrieve information about
 
 - **BO → Goods Flow → Incoming Documents → Distribution Button**
 
- The "Distribution" feature allows users to distribute merchandise proportionally across multiple stores, with two distribution types:
+     The "Distribution" feature allows users to distribute merchandise proportionally across multiple stores, with two distribution types:
+     
      - 'PF' (based on product family) and 'FR' (without product family restrictions).
      -  After selecting the percentages, users can manually adjust percentages for each store.
      -  The distribution type cannot be changed from the "Distribution Form", but percentages can be modified.
