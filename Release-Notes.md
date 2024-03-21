@@ -73,9 +73,9 @@ The Optical Products Form allows users to efficiently retrieve information about
 
 ### Distribution feauture rework
 
-- **BO -> Goods Flow -> Incoming Documents -> Distribution Button**
+- **BO → Goods Flow → Incoming Documents → Distribution Button**
 
-  The "Distribution" feature allows users to distribute merchandise proportionally across multiple stores, with two distribution types:
+ The "Distribution" feature allows users to distribute merchandise proportionally across multiple stores, with two distribution types:
      - 'PF' (based on product family) and 'FR' (without product family restrictions).
      -  After selecting the percentages, users can manually adjust percentages for each store.
      -  The distribution type cannot be changed from the "Distribution Form", but percentages can be modified.
@@ -85,7 +85,7 @@ The Optical Products Form allows users to efficiently retrieve information about
 
 ### New Features
 
-- **BO -> WorkOrder -> Kit Configurator**
+- **BO → WorkOrder → Kit Configurator**
 
     - Added "Default Service" row type for kit configuration which allows adding a single product as a mandatory item inside the kit.
     - User will be prompted to add the default service automatically when saving the glasses configurator if not added manually and will add the minimum 
