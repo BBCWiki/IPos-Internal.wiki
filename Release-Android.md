@@ -11,6 +11,7 @@
 
 
 2. **Generate Signed Bundle**
+   
    - Click on triple dots (...)  → build  → Generate Signed Bundle.
    - Proceed by clicking "Next" on all prompts in the pop-up window.
 
@@ -19,6 +20,7 @@
 
 
 3. **Deployment Process**
+  
    - Navigate to the release folder.
    - Copy everything inside.
    - Paste the copied contents to \\10.5.6.114\wwwroot\IPOS\Android.
