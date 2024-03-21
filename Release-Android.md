@@ -11,7 +11,7 @@
 
 
 2. **Generate Signed Bundle**
-   - Click on triple dots (...) -> build -> Generate Signed Bundle.
+   - Click on triple dots (...)  → build  → Generate Signed Bundle.
    - Proceed by clicking "Next" on all prompts in the pop-up window.
 
 
