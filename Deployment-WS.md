@@ -1,4 +1,4 @@
-# Ipos Android Installation Guide
+# Installation Guide WS
 
 ## Installing Each Component
 
