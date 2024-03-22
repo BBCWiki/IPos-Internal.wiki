@@ -1,1 +1,1 @@
-WS Android iOS Release
+## Web Service Release Guide
