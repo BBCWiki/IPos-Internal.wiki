@@ -1,1 +1,1 @@
-Release WS Android
+WS Android iOS Release
