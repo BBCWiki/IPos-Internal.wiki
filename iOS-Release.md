@@ -19,19 +19,19 @@
 
 ### Product
 
-After that `Click` on Product    Archive.
+After that `Click` on Product → Archive.
 
 ### Deployment
 
 **Via App Store**
 1. After it’s finished, a new window will appear. 
-2. Select the latest version and click on Distribute App.
-3. Choose Custom and click Next.
-4. Select App Store Connect, then Upload.
-5. Click Next until Upload appears, then click on Upload.
+2. Select the latest version and click on `Distribute App`.
+3. Choose Custom and click `Next`.
+4. Select App Store Connect, then `Upload`.
+5. Click `Next` until `Upload` appears, then click on `Upload`.
 
 **Via Client Server**
-1. Right-click on the specific version.
-2. Click on Show in Finder.
+1. `Right` click on the specific version.
+2. Click on `Show` in Finder.
 3. Archive the file and put it on the client’s server.
 
