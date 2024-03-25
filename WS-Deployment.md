@@ -2,7 +2,7 @@
 
 ## Installing Each Component
 
-### 1.1 IIS (Internet Information Services)
+### 1 IIS (Internet Information Services)
 
 Download the archive "WebServiceInstaller.7z" from the address http://portal.sbsoftware.ro/ipos/Android/ and extract it to the "C:\BBC" directory of the store. 
 
@@ -24,7 +24,7 @@ To verify if IIS is installed, search for "**IIS**" in the menu bar, and the res
 
 ![IIS](https://github.com/DRainBBC/Semnatura/assets/148052708/6be9205e-cdb0-40b6-9f7e-8d1178ca71c7)
 
-### 1.2 Web Services
+### 2 Web Services
 
 
 #### 1.2.1 Compatibility Between Web Services and Database (DB)
@@ -38,7 +38,7 @@ Upon first login, the database will be automatically updated. In the accompanyin
 ![DB](https://github.com/DRainBBC/Semnatura/assets/148052708/61266010-e15e-490f-a095-e01e3111595a)
 
 
-#### 1.2.3 Where to Find the Latest Version of Web Services
+#### 3 Where to Find the Latest Version of Web Services
 
 The latest version of web services can be accessed in [BBC FTP]. To access this BBC FTP, please use AnyDesk with the address "bbcftp1@ad", and the corresponding password can be found in KeePass at the location → SB Software → BBC FTP.
 
@@ -50,7 +50,7 @@ Location of the latest version of WS.
 
 The path and exact locati on of the latest WS version.
 
-#### 1.2.4 Web Services Installation
+#### 4 Web Services Installation
 
 **THIS PARAGRAPH IS EXECUTED ONLY IF IT IS A NEW CLIENT** 
 
@@ -66,12 +66,12 @@ Run the **SCHEDULED OPERATION** "IposUpdater", created during the installation o
 
 Check the installation status by following the log: "IPOS.Updater.TraceYyyy_mm_dd" with the path: "C:\BBC\Logs\yyyy_mm\IPOS.Updater".
 
-#### 1.2.5 Updating Web Services (if needed)
+#### 5 Updating Web Services (if needed)
 
 To update the latest version of web services, copy from "WS_Latest versions" to the client's folder where you want the WS update (See 1.2.3 for more information).
 Run the scheduled operation "IposUpdater" again to apply the new web services. Otherwise, the operation will run automatically every 4 hours if immediate assignment of the new WS is not desired.
 
-#### 1.2.6 Verifying Web Services Functionality
+#### 6 Verifying Web Services Functionality
 
 To verify the current version of the WebService, open the browser and enter the address: "http://localhost/IposVision/v4/PromoEngine/api/Version/GetVersion" in the "Search" bar, and the current version of the WS should be displayed as shown in the image below.
 
