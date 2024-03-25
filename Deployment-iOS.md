@@ -41,11 +41,22 @@
 
 10. When the previous steps have been completed it is necessary to send an email to helpdesk@bbctech.it, so that IT Support will remotely send you the IposVision APP. The following message will appear on the screen, press Install. 
 
+![Screenshot 2024-03-25 101729](https://github.com/BBCWiki/IPos/assets/164161230/c993364f-a9f3-43fa-b916-104fbfb84331)
+
 11. When the installation is finished you will see the icon to access iPOS 
+
+![Screenshot 2024-03-25 101757](https://github.com/BBCWiki/IPos/assets/164161230/4416a295-8adc-424d-a586-412b0700c8f3)
 
 12. At the first access to iPOS from IPAD you will see the following screen, you will be asked for an activation code to perform the automatic configuration. This code will be provided by IT BBC, if authorization is requested to access the position you must press "Allow"
 
+![Screenshot 2024-03-25 101826](https://github.com/BBCWiki/IPos/assets/164161230/65819c63-7a18-40f6-864e-00aeb2feabff)
+
 13. After entering the authentication code provided, you will see the following screen. The application is trying to configure the parameters by retrieving them from the master computer in Store.
 
+![Screenshot 2024-03-25 101851](https://github.com/BBCWiki/IPos/assets/164161230/6a097f48-3058-47a3-aa83-22757293219c)
+
 14. If the self-configuration procedure has been completed successfully you will see the following message 
+
+![Screenshot 2024-03-25 101916](https://github.com/BBCWiki/IPos/assets/164161230/7b78be2f-ed82-47db-850c-a55422ba33c7)
+
 
