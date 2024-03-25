@@ -1,6 +1,4 @@
-# How to Install IPOSVision on iPad
-
-## How to register devices on MDM
+# How to register devices on MDM
 
 1. From iPad, open the Safari internet browser and connect to [http://mdmapple.bbctech.it](http://mdmapple.bbctech.it).
 
