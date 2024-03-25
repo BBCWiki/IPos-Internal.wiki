@@ -3,7 +3,7 @@
 ### iPOS
 
 1. Click on iPOS.
-2. Under TARGETS, click on iPOS-.
+2. Under TARGETS, click on iPOS.
 3. Under Identity, scroll down and look for Version.
    - Modify it like 4.YY.MMVV where:
      - YY is the Year
