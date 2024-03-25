@@ -36,6 +36,9 @@
 
 ![Screenshot 2024-03-25 101156](https://github.com/BBCWiki/IPos/assets/164161230/419a6efd-1ad6-49e0-b9f7-af59c211d380)
 
+
+# How to install iPOS on IPad
+
 10. When the previous steps have been completed it is necessary to send an email to helpdesk@bbctech.it, so that IT Support will remotely send you the IposVision APP. The following message will appear on the screen, press Install. 
 
 11. When the installation is finished you will see the icon to access iPOS 
