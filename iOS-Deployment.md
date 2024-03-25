@@ -12,7 +12,7 @@
 
 ![Devices](https://github.com/BBCWiki/IPos/assets/164161230/866a3778-594a-4b7a-8b96-fd2f7da08620)
 
-4. After pressing the ENROLL button, you'll be prompted with a question; select `Allow`.
+4. After pressing the `ENROLL` button, you'll be prompted with a question; select `Allow`.
 
 ![Screenshot 2024-03-25 100837](https://github.com/BBCWiki/IPos/assets/164161230/577e4003-8378-40da-9de1-2d64fdba58ad)
 
