@@ -1,22 +1,42 @@
 # How to Install IPOSVision on iPad
 
+## How to register devices on MDM
+
 1. From iPad, open the Safari internet browser and connect to [http://mdmapple.bbctech.it](http://mdmapple.bbctech.it).
+
+![mdmapple bbctech it](https://github.com/BBCWiki/IPos/assets/164161230/4656c988-132e-4948-8b7d-62b06b61a7ab)
 
 2. When prompted for credentials, enter the Username and Password provided by BBC Support, then press the Log In button.
 
+![My Devices](https://github.com/BBCWiki/IPos/assets/164161230/89ee2798-f3a3-47f6-871b-99b3423b64d5)
+
 3. You will see a page with all the Apple devices connected to your shop or user account. If there are multiple devices, locate and press the ENROLL button corresponding to the iPad you are configuring (named "This iPad").
+
+![Devices](https://github.com/BBCWiki/IPos/assets/164161230/866a3778-594a-4b7a-8b96-fd2f7da08620)
 
 4. After pressing the ENROLL button, you'll be prompted with a question; select "Allow".
 
+![Screenshot 2024-03-25 100837](https://github.com/BBCWiki/IPos/assets/164161230/577e4003-8378-40da-9de1-2d64fdba58ad)
+
 5. The following screen will be displayed, select "Install".
+
+![Profile Installed](https://github.com/BBCWiki/IPos/assets/164161230/730dce22-40c0-483e-bbf3-cab5d582b77a)
 
 6. When prompted for authorization of certificates, press "Install".
 
+![Warning](https://github.com/BBCWiki/IPos/assets/164161230/05d1e243-5a00-4505-856c-96b78cdb3b84)
+
 7. On the next message, select "Trust".
+
+![Remote Management](https://github.com/BBCWiki/IPos/assets/164161230/748e9c05-f2ec-4f11-9fbb-61cad659dca5)
 
 8. You will see a screen indicating that the installation of the profile was successful, press "Done".
 
+![Profile Installed](https://github.com/BBCWiki/IPos/assets/164161230/4cc884f3-19a0-4b41-aeea-1f0edd1f709f)
+
 9. You will be redirected to the mdmapple.bbctech.it website where you'll see that the iPad has been associated correctly.
+
+![Screenshot 2024-03-25 101156](https://github.com/BBCWiki/IPos/assets/164161230/419a6efd-1ad6-49e0-b9f7-af59c211d380)
 
 10. When the previous steps have been completed it is necessary to send an email to helpdesk@bbctech.it, so that IT Support will remotely send you the IposVision APP. The following message will appear on the screen, press Install. 
 
