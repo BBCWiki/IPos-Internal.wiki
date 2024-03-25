@@ -4,31 +4,31 @@
 
 ![mdmapple bbctech it](https://github.com/BBCWiki/IPos/assets/164161230/4656c988-132e-4948-8b7d-62b06b61a7ab)
 
-2. When prompted for credentials, enter the Username and Password provided by BBC Support, then press the Log In button.
+2. When prompted for credentials, enter the Username and Password provided by BBC Support, then press the `Log In`.
 
 ![My Devices](https://github.com/BBCWiki/IPos/assets/164161230/89ee2798-f3a3-47f6-871b-99b3423b64d5)
 
-3. You will see a page with all the Apple devices connected to your shop or user account. If there are multiple devices, locate and press the ENROLL button corresponding to the iPad you are configuring (named "This iPad").
+3. You will see a page with all the Apple devices connected to your shop or user account. If there are multiple devices, locate and press the `ENROLL` corresponding to the iPad you are configuring (named "This iPad").
 
 ![Devices](https://github.com/BBCWiki/IPos/assets/164161230/866a3778-594a-4b7a-8b96-fd2f7da08620)
 
-4. After pressing the ENROLL button, you'll be prompted with a question; select "Allow".
+4. After pressing the ENROLL button, you'll be prompted with a question; select `Allow`.
 
 ![Screenshot 2024-03-25 100837](https://github.com/BBCWiki/IPos/assets/164161230/577e4003-8378-40da-9de1-2d64fdba58ad)
 
-5. The following screen will be displayed, select "Install".
+5. The following screen will be displayed, select `Install`.
 
 ![Profile Installed](https://github.com/BBCWiki/IPos/assets/164161230/730dce22-40c0-483e-bbf3-cab5d582b77a)
 
-6. When prompted for authorization of certificates, press "Install".
+6. When prompted for authorization of certificates, press `Install`.
 
 ![Warning](https://github.com/BBCWiki/IPos/assets/164161230/05d1e243-5a00-4505-856c-96b78cdb3b84)
 
-7. On the next message, select "Trust".
+7. On the next message, select `Trust`.
 
 ![Remote Management](https://github.com/BBCWiki/IPos/assets/164161230/748e9c05-f2ec-4f11-9fbb-61cad659dca5)
 
-8. You will see a screen indicating that the installation of the profile was successful, press "Done".
+8. You will see a screen indicating that the installation of the profile was successful, press `Done`.
 
 ![Profile Installed](https://github.com/BBCWiki/IPos/assets/164161230/4cc884f3-19a0-4b41-aeea-1f0edd1f709f)
 
@@ -47,7 +47,7 @@
 
 ![Screenshot 2024-03-25 101757](https://github.com/BBCWiki/IPos/assets/164161230/4416a295-8adc-424d-a586-412b0700c8f3)
 
-12. At the first access to iPOS from IPAD you will see the following screen, you will be asked for an activation code to perform the automatic configuration. This code will be provided by IT BBC, if authorization is requested to access the position you must press "Allow"
+12. At the first access to iPOS from IPAD you will see the following screen, you will be asked for an activation code to perform the automatic configuration. This code will be provided by IT BBC, if authorization is requested to access the position you must press `Allow`
 
 ![Screenshot 2024-03-25 101826](https://github.com/BBCWiki/IPos/assets/164161230/65819c63-7a18-40f6-864e-00aeb2feabff)
 
