@@ -24,7 +24,7 @@ After entering the data in the application interface:
 - StoreId: Store Id of the store.
 - Logistic Mode: When checked, the logistics mode is activated; otherwise, you are in cashier mode.
 - Cash Register: Default value is 1 (In case there are multiple cash registers in the store, it is incremented).
-Press the "Prova" button. Finally, the result should be presented in accordance with the image below:
+Press the `Prova` button. Finally, the result should be presented in accordance with the image below:
 
 ![Connessione stabile](https://github.com/BBCWiki/IPos/assets/164161230/26b90b46-2190-4f39-a226-bd7c57ee03e1)
 
