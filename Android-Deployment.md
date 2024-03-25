@@ -1,18 +1,18 @@
 # Android Application
 
-### 2.1 Compatibility with WS
+### Compatibility with WS
 
 To ensure proper functionality, please verify that the current version of the Android application utilizes at least the Web Services mentioned in the download link of "IposAndroid", available at: "http://portal.sbsoftware.ro/ipos/Android/".
 
 ![Portal sb](https://github.com/BBCWiki/IPos/assets/164161230/ff8da40a-d9c8-4f82-863a-9123f9a43c61)
 
-### 2.2 Latest Version of the Application
+### Latest Version of the Application
 The latest version of the Android application can be found on our internal platform. Access [http://portal.sbsoftware.ro/ipos/Android/].
 
-### 2.3 How to Install the Android Application
+###  How to Install the Android Application
 Download the Android application to your handheld device from [http://portal.sbsoftware.ro/ipos/Android/], using the first link available on this page, and initiate the downloaded installer.
 
-### 2.4 How to Verify Functionality
+###  How to Verify Functionality
 Connect to IPOS using "iposadm" as the password, then press the settings button. Finally, the menu will appear as shown in the image below:
 
 ![Android settings](https://github.com/BBCWiki/IPos/assets/164161230/f706094c-a6fe-44b3-9383-f2aa7b09d182)
