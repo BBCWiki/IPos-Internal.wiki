@@ -32,7 +32,7 @@
 
 ![Profile Installed](https://github.com/BBCWiki/IPos/assets/164161230/4cc884f3-19a0-4b41-aeea-1f0edd1f709f)
 
-9. You will be redirected to the mdmapple.bbctech.it website where you'll see that the iPad has been associated correctly.
+9. You will be redirected to the www.mdmapple.bbctech.it website where you'll see that the iPad has been associated correctly.
 
 ![Screenshot 2024-03-25 101156](https://github.com/BBCWiki/IPos/assets/164161230/419a6efd-1ad6-49e0-b9f7-af59c211d380)
 
