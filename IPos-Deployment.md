@@ -12,7 +12,7 @@
 
 
 2. Edit customer's **Deployment Manifest**
-   - pen deployment manifest specific for the environment to Update: Ipos-<Customer>-<Environment>.application (with Drag and drop on MageUI)
+   - Open deployment manifest specific for the environment to Update: Ipos-< Customer >-< Environment >.application (with Drag and drop on MageUI)
 
 ![Mageui](https://github.com/BBCWiki/IPos/assets/164161230/0b314807-51fc-46c4-b138-66ac1b9550aa)
 
