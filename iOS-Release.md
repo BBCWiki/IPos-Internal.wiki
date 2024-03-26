@@ -1,4 +1,4 @@
-## Release 
+
 
 - Click on iPOS.
 - Under TARGETS, click on iPOS → Under Identity, scroll down and look for Version.
