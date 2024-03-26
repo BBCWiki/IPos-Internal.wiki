@@ -15,7 +15,7 @@ The latest version of the Android application can be found on our internal platf
 Download the Android application to your handheld device from [http://portal.sbsoftware.ro/ipos/Android/], using the first link available on this page, and initiate the downloaded installer.
 
 ###  How to Verify Functionality
-Connect to IPOS using "iposadm" as the password, then press the `save` button. Finally, the menu will appear as shown in the image below:
+Connect to IPOS using "iposadm" as the password, then press the `login` button. Finally, the menu will appear as shown in the image below:
 
 ![Android settings](https://github.com/BBCWiki/IPos/assets/164161230/f706094c-a6fe-44b3-9383-f2aa7b09d182)
 
