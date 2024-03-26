@@ -19,7 +19,7 @@ Connect to IPOS using "iposadm" as the password, then press the `save` button. F
 
 ![Android settings](https://github.com/BBCWiki/IPos/assets/164161230/f706094c-a6fe-44b3-9383-f2aa7b09d182)
 
-After entering the data in the application interface:
+After entering the data in the application interface ( edit password is 7879) :
 - Data Source: The database the application works on (the IP of the StoreServer PC in the store).
 - StoreId: Store Id of the store.
 - Logistic Mode: When checked, the logistics mode is activated; otherwise, you are in cashier mode.
