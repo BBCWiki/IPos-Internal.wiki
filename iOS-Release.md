@@ -14,11 +14,11 @@
 ![Screenshot 2024-03-25 175625](https://github.com/BBCWiki/IPos/assets/164161230/12fc12a9-b903-4da4-8e39-ae02dc4b3716)
 
 
-### Product
+## Product
 
 - After that `Click` on Product → Archive.
 
-### Deployment
+## Deployment
 
 **Via App Store**
 1. After it’s finished, a new window will appear. 
