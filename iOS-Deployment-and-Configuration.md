@@ -62,3 +62,24 @@
 
 # Configuration iPOS 
 
+## How to Verify Functionality
+
+Connect to IPOS using "iposadm" as the password, then press the `login` button. Finally, the menu will appear as shown in the image below:
+
+![1625BCED-4A0E-49B0-B730-138CFC04ECA2](https://github.com/BBCWiki/IPos/assets/164161230/ce830c65-1579-4394-8859-74ddd7eb9b78)
+
+After entering the data in the application interface click edit (password:7879) :
+
+![33A3C9FB-47F0-4AAE-B9DE-E8BB639A3A99](https://github.com/BBCWiki/IPos/assets/164161230/f191acbe-2468-48b3-9dad-4caefc236cd9)
+
+From menu select "Settings" to change the following data:
+
+- Data Source: The database the application works on (the IP of the StoreServer PC in the store).
+- StoreId: Store Id of the store.
+- Cash Register: Default value is 1 (In case there are multiple cash registers in the store, it is incremented) and press save.
+
+![Progetto senza titolo](https://github.com/BBCWiki/IPos/assets/164161230/7b9cb533-6d09-4e81-8657-8e16e01ea983)
+
+In the final step, after authentication with the ID "admin" and the corresponding password.
+
+
