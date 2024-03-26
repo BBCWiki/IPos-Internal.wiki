@@ -1,14 +1,13 @@
 ## Instructions for Release iOS
 
-1. **Click on iPOS.**
-2. **Under TARGETS, click on iPOS → Under Identity, scroll down and look for Version.**
+1. Click on **iPOS**.
+2. Under TARGETS, click on iPOS → Under Identity, scroll down and look for Version.
      - Modify it like 4.YY.MMVV where:
      - YY is the Year
      - MM is the Month
      - VV is the Version for that month
      - Example: 4.24.0301 (first version from March 2024)
-3. **Build**:
-   - Modify it to be like the Version but without the "."
+     - Build : Modify it to be like the Version but without the "."
 
 
 ![Screenshot 2024-03-25 175625](https://github.com/BBCWiki/IPos/assets/164161230/12fc12a9-b903-4da4-8e39-ae02dc4b3716)
