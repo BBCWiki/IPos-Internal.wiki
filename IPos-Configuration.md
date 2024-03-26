@@ -1,1 +1,0 @@
-IPos configuration
