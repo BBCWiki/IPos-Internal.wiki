@@ -1,13 +1,13 @@
 ## Release 
 
- Click on iPOS.
- Under TARGETS, click on iPOS → Under Identity, scroll down and look for Version.
+- Click on iPOS.
+- Under TARGETS, click on iPOS → Under Identity, scroll down and look for Version.
      - Modify it like 4.YY.MMVV where:
      - YY is the Year
      - MM is the Month
      - VV is the Version for that month
      - Example: 4.24.0301 (first version from March 2024)
- Build:
+- Build:
    - Modify it to be like the Version but without the "."
 
 
@@ -16,7 +16,7 @@
 
 ### Product
 
-After that `Click` on Product → Archive.
+- After that `Click` on Product → Archive.
 
 ### Deployment
 
