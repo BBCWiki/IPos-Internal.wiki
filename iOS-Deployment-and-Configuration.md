@@ -78,7 +78,7 @@ From menu select "Settings" to change the following data:
 - StoreId: Store Id of the store.
 - Cash Register: Default value is 1 (In case there are multiple cash registers in the store, it is incremented) and press save.
 
-![Progetto senza titolo](https://github.com/BBCWiki/IPos/assets/164161230/7b9cb533-6d09-4e81-8657-8e16e01ea983)
+![Progetto senza titolo](https://github.com/BBCWiki/IPos/assets/164161230/6be2d584-5ccc-4633-853f-c1f50275a64b)
 
 In the final step, after authentication with the ID "admin" and the corresponding password.
 
