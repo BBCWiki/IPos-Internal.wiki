@@ -60,4 +60,5 @@
 ![Screenshot 2024-03-25 101916](https://github.com/BBCWiki/IPos/assets/164161230/7b78be2f-ed82-47db-850c-a55422ba33c7)
 
 
-# Configuration Application 
+# Configuration iPOS 
+
