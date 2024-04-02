@@ -12,5 +12,5 @@ Before creating the Release, make sure to "**Clean**" and "**Rebuild**" the Web 
 
 2. **Creating the Release**
    
-   - To create the release of the web services, `click right` on the "IposWebApi" project →  Publish →  Publish.
+   - To create the release of the web services, `click right` on the "IposWebApi" Project →  Publish →  Publish.
    - Copy the PromoEngine folder from the local machine (address: "C:\Users\user\Desktop\WebDeploy") to bbcftp at: "C:\WS-IPOS-LATESTVS".
