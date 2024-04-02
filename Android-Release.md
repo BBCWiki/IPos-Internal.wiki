@@ -3,8 +3,8 @@
 1. **Increment Version Code and Change Version Name in build.gradle**
    
    - Open `build.gradle`.
-   - Increment the Version Code by 1.
-   - Change the Version Name.
+   - Increment the version code by 1.
+   - Change the version name.
 
 ![Screenshot 2024-03-21 110758](https://github.com/BBCWiki/IPos/assets/164161230/88b4b84b-b670-49a7-8ccf-3f9e888afa9d)
 
