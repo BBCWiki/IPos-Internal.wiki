@@ -13,7 +13,7 @@
 
 3. **Authentication and Database Update:**
    - Log in using the credentials admin/1111.
-   - Update the database will be updated to the last version of IPOS.
+   - The database will be updated to the last version of IPOS.
 
 ![image_2024_04_03T11_26_26_361Z](https://github.com/BBCWiki/IPos/assets/164161230/888099c3-3411-4c8a-83ed-ec58f383ab73)
 
