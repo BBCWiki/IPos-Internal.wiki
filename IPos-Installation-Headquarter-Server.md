@@ -29,18 +29,39 @@
    
 ![image_2024_04_03T13_37_03_830Z](https://github.com/BBCWiki/IPos/assets/164161230/3bc89520-8f94-42fc-93ef-f92e0d77c192)
 
+- Then, navigate to DataBase Engine Configuration -> Mixed mode -> Password : BBCTech12 -> `Add Current User` -> Next
+
+![image_2024_04_03T13_38_08_384Z](https://github.com/BBCWiki/IPos/assets/164161230/a29b7db3-82bc-4e5d-832e-22a212bf40b9)
+
 - Complete the installation.
 
 3. **Download SQL Server Management Studio (SSMS)**:
-   - [Download SSMS](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16).
-   - Restart the system upon installation completion.
+   
+   - Enter the credentials.
+
+   - Right-click on Database -> Restore Database -> Select Device, then on the three dots next to it, add the file with the backup where it was saved.
+
+   - In Security, right-click -> New Login -> Login name: `IPos`, choose SQL Server Authentication -> Password: `BBCTech06`, Uncheck "Enforce password policy".
+
+   - Then, under Server Roles, select: `sysadmin`.
 
 4. **Backup Transfer**:
-   - Copy the backup of the new machine to 10.5.6.156 in the "Template" folder with password "BBCTech20".
+   - Start by accessing the portal: [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/) from the client's associated file.
+   - After installation, connect to settings using the password: `iposadm`.
+   - In Application, select the 3 strings and modify them with the new data from the created SQL.
+   - Subsequently, generate a new license. The generated license is added to the -> License Code.
+
+![image_2024_04_03T14_09_24_044Z](https://github.com/BBCWiki/IPos/assets/164161230/a41f8fe2-200b-475c-b4a3-cd0917b995d9)
+
+   - Finally, log in directly with:
+     - Username: `Admin`
+     - Password: `111`
+  
+   - into the Backoffice.
 
 5. **SQL Server Configuration**:
    - Enter the credentials.
-   - Right-click on the Database -> Restore Database -> Select "Device" and add the backup file.
+   - Right-click on the Database → Restore Database → Select `Device` and add the backup file.
    - Create a new login with specified credentials and assign the "sysadmin" role in server properties.
 
 6. **Ipos Installation**:
@@ -51,7 +72,7 @@
    - Log in as administrator (Username: Admin, Password: 111) in Backoffice.
 
 7. **Configuration on SQL Server Configuration Manager**:
-   - Expand SQL Server Network Configuration -> Protocols for IPOs -> TCP/IP.
+   - Expand SQL Server Network Configuration → Protocols for IPOs → TCP/IP.
    - Set TCP port to 1433.
    - Restart SQL Server (IPOS) service.
    - Configure Windows Defender Firewall to allow traffic on port 1433.
