@@ -76,3 +76,31 @@
    - Set TCP port to 1433.
    - Restart SQL Server (IPOS) service.
    - Configure Windows Defender Firewall to allow traffic on port 1433.
+
+
+# Company and Store Configuration at Headquarters
+
+## Customer Configuration
+
+Open IPos in BackOffice -> Registry -> Basic Information -> Companies (Modify the name for each customer company)
+Stores -> Add -> Store code or denomination plus the name -> Select = Company
+
+Execute SQL to enable the Licenses button in BackOffice
+
+SQL Copy code insert into SecuritySystemPermissions (OID,Name, Description,CategoryId)
+values (NEWID(), 'sbLicenses', 'Registry --> Base Informations --> Licenses',3)
+This activates the Licenses button in BackOffice
+
+Close and reopen Ipos
+
+Backoffice -> on 2. Store -> Modify the license then add the Connection String (obtained from another server = Data Source=localhost\IPOS;Initial 
+Catalog=HQR;Integrated Security=False;User ID=ipos;Password=BBCTech06;Connect Timeout=10;Application Name=IPOS)
+
+If the customer doesn't want, we add the instance the customer desires (SQLExpress)
+
+Devices    Printer manufacturer -> Epson Intelligent = save
+
+
+
+
+
