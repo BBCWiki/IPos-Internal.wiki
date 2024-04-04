@@ -29,7 +29,7 @@
    
 ![image_2024_04_03T13_37_03_830Z](https://github.com/BBCWiki/IPos/assets/164161230/3bc89520-8f94-42fc-93ef-f92e0d77c192)
 
-- Then, navigate to DataBase Engine Configuration -> Mixed mode -> Password : BBCTech12 -> `Add Current User` -> Next
+- Then, navigate to DataBase Engine Configuration ⭢ Mixed mode ⭢ Password : BBCTech12 ⭢ `Add Current User` ⭢ Next
 
 ![image_2024_04_03T13_38_08_384Z](https://github.com/BBCWiki/IPos/assets/164161230/a29b7db3-82bc-4e5d-832e-22a212bf40b9)
 
@@ -39,9 +39,9 @@
    
    - Enter the credentials.
 
-   - Right-click on Database -> Restore Database -> Select Device, then on the three dots next to it, add the file with the backup where it was saved.
+   - Right-click on Database ⭢ Restore Database ⭢ Select Device, then on the three dots next to it, add the file with the backup where it was saved.
 
-   - In Security, right-click -> New Login -> Login name: `IPos`, choose SQL Server Authentication -> Password: `BBCTech06`, Uncheck "Enforce password policy".
+   - In Security, right-click ⭢ New Login ⭢ Login name: `IPos`, choose SQL Server Authentication -> Password: `BBCTech06`, Uncheck "Enforce password policy".
 
    - Then, under Server Roles, select: `sysadmin`.
 
@@ -82,23 +82,24 @@
 
 ## Customer Configuration
 
-Open IPos in BackOffice -> Registry -> Basic Information -> Companies (Modify the name for each customer company)
-Stores -> Add -> Store code or denomination plus the name -> Select = Company
+Open IPos in BackOffice ⭢ Registry ⭢ Basic Information ⭢ Companies (Modify the name for each customer company)
+
+Stores ⭢ Add ⭢ Store code or denomination plus the name ⭢ Select = Company
 
 Execute SQL to enable the Licenses button in BackOffice
 
 SQL Copy code insert into SecuritySystemPermissions (OID,Name, Description,CategoryId)
-values (NEWID(), 'sbLicenses', 'Registry --> Base Informations --> Licenses',3)
+values (NEWID(), 'sbLicenses', 'Registry ⭢ Base Informations ⭢ Licenses',3)
 This activates the Licenses button in BackOffice
 
 Close and reopen Ipos
 
-Backoffice -> on 2. Store -> Modify the license then add the Connection String (obtained from another server = Data Source=localhost\IPOS;Initial 
-Catalog=HQR;Integrated Security=False;User ID=ipos;Password=BBCTech06;Connect Timeout=10;Application Name=IPOS)
+Backoffice ⭢ on 2. Store -> Modify the license then add the Connection String (obtained from another server = Data Source=localhost\IPOS;Initial 
+Catalog=HQR ;Integrated Security=False; User ID=ipos ;Password=BBCTech06 ;Connect Timeout=10 ;Application Name=IPOS)
 
 If the customer doesn't want, we add the instance the customer desires (SQLExpress)
 
-Devices    Printer manufacturer -> Epson Intelligent = save
+Devices Printer ⭢ manufacturer ⭢ Epson Intelligent = save
 
 
 
