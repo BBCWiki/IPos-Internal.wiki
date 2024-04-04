@@ -10,7 +10,7 @@
 
 
 
-2. **Generate Signed Bundle**
+2. **Generate Sig ned Bundle**
    
    - Click on triple dots (...)  → build  → Generate signed bundle.
    - Proceed by clicking "Next" on all prompts in the pop-up window.
