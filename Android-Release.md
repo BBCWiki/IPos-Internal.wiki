@@ -2,7 +2,7 @@
 
 1. **Increment Version Code and Change Version Name in build.gradle**
    
-   - Open `build.gradle`.
+   - Open `build.gradle` .
    - Increment the version code by 1.
    - Change the version name.
 
