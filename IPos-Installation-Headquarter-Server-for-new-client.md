@@ -74,7 +74,7 @@
    - Install using password "iposadm".
    - Connect the application strings to the new SQL server created.
    - Create a new license and add it to the license code.
-   - Log in as administrator (Username: Admin, Password: 111) in Backoffice.
+   - Log in as administrator (Username: Admin, Password: 1111 or 9999) in Backoffice.
 
 7. **Configuration on SQL Server Configuration Manager**:
    - Expand SQL Server Network Configuration → Protocols for IPOs → TCP/IP.
