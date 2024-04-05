@@ -27,10 +27,10 @@ To verify if IIS is installed, search for "**IIS**" in the menu bar, and the res
 ### 2 Web Services
 
 
-#### 1.2.1 Compatibility Between Web Services and Database (DB)
+#### 2.1 Compatibility Between Web Services and Database (DB)
 The higher version of the web service (WS) ensures compatibility with the features of the previous version of the database (DB). Specifically, a WS version with a higher number than the DB version is guaranteed to support all the features presented in the previous version of the database.
 
-#### 1.2.2 Compatibility with the Database
+#### 2.2 Compatibility with the Database
 The latest version of the IPOS database is accessible when downloading the latest version of the Ipos application. 
 Upon first login, the database will be automatically updated. In the accompanying image, it can be observed that a newer version of the IPOS application has been installed, and the database has been updated accordingly. If DBVersion does not appear in the database properties, it will be manually inserted by taking the version of the IPOS application. (This DBVersion is inserted in the "extended properties" of the respective DB property).
 
@@ -38,7 +38,7 @@ Upon first login, the database will be automatically updated. In the accompanyin
 ![DB](https://github.com/DRainBBC/Semnatura/assets/148052708/61266010-e15e-490f-a095-e01e3111595a)
 
 
-#### 3 Where to Find the Latest Version of Web Services
+#### 2.3 Where to Find the Latest Version of Web Services
 
 The latest version of web services can be accessed in [BBC FTP]. To access this BBC FTP, please use AnyDesk with the address "bbcftp1@ad", and the corresponding password can be found in KeePass at the location → SB Software → BBC FTP.
 
@@ -50,7 +50,7 @@ Location of the latest version of WS.
 
 The path and exact locati on of the latest WS version.
 
-#### 4 Web Services Installation
+#### 2.4 Web Services Installation
 
 **THIS PARAGRAPH IS EXECUTED ONLY IF IT IS A NEW CLIENT** 
 
@@ -66,12 +66,7 @@ Run the **SCHEDULED OPERATION** "IposUpdater", created during the installation o
 
 Check the installation status by following the log: "IPOS.Updater.TraceYyyy_mm_dd" with the path: "C:\BBC\Logs\yyyy_mm\IPOS.Updater".
 
-#### 5 Updating Web Services (if needed)
-
-To update the latest version of web services, copy from "WS_Latest versions" to the client's folder where you want the WS update (See 1.2.3 for more information).
-Run the scheduled operation "IposUpdater" again to apply the new web services. Otherwise, the operation will run automatically every 4 hours if immediate assignment of the new WS is not desired.
-
-#### 6 Verifying Web Services Functionality
+#### 2.5 Verifying Web Services Functionality
 
 To verify the current version of the WebService, open the browser and enter the address: "http://localhost/IposVision/v4/PromoEngine/api/Version/GetVersion" in the "Search" bar, and the current version of the WS should be displayed as shown in the image below.
 
@@ -80,4 +75,3 @@ To verify the current version of the WebService, open the browser and enter the 
 Verification of Web Services functionality can be performed using the "CheckIposVisionWebServices" application from the "C:\BBC\WebServiceInstaller" directory of the respective PC. The result should be similar to the one presented in the image below to confirm the correctness of the operation.
 
 ![CheckIposVisionWebServices](https://github.com/DRainBBC/Semnatura/assets/148052708/bacb6d78-6733-4a7c-881d-f296e7b0ee84)
-
