@@ -22,23 +22,23 @@ Open Ipos and enter only the password: `iposadm`, then click on Settings
 
 >[!NOTE]
    >
-   >a pop-up window will appear with "Retry" or "Cancel" and click on "Cancel".
+   >a pop-up window will appear with "Retry" or `Cancel` and click on `Cancel`.
 
 Go to Application -> and modify (in Central Server we will input the IP server name of the office, for example: `10.5.6.180` we will select -> SQL Server Authentication and login -> `ipos - BBCTech06` and Database -> `HQR`.
 
 ![image_2024_04_05T09_50_56_649Z](https://github.com/BBCWiki/IPos/assets/165676245/7afa7580-0096-4cac-8786-88edfaf30fca)
 
-Then -> test control and if everything is okay a pop-up window with 'OK' will appear.
+Then -> test control and if everything is okay a pop-up window with `OK` will appear.
 
 Go to General -> and add Store Code and Cash Register 
 
 ## The start of the installation
 
-Click on Initialize Store (multiple pop-up windows will appear and click 'OK' on all of them) and when a pop-up window appears with restart and close -> click on "Close".
+Click on Initialize Store (multiple pop-up windows will appear and click `OK` on all of them) and when a pop-up window appears with restart and close -> click on `Close`.
 
 ![image_2024_04_05T10_03_12_043Z](https://github.com/BBCWiki/IPos/assets/165676245/e2f61245-3969-49fd-bbdf-323cd2f5b03b)
 
-Then you will install SQL Server Studio with the location provided by them and wait for completion -> once completed click "Close" to start the SQL installation. After everything is installed, you should get something like this : 
+Then you will install SQL Server Studio with the location provided by them and wait for completion -> once completed click `Close` to start the SQL installation. After everything is installed, you should get something like this : 
 
 ![image_2024_04_05T13_36_06_947Z](https://github.com/BBCWiki/IPos/assets/165676245/de6f21ad-73c7-46a4-9002-77ad2559aa76)
 
