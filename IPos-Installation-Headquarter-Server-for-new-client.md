@@ -55,7 +55,7 @@
 
    - Finally, log in directly with:
      - Username: `admin`
-     - Password: `1111`
+     - Password: `1111` or `9999`
   
    - into the Backoffice.
 
