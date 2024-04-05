@@ -15,12 +15,22 @@ After downloading, create a folder named BBC on drive C -> within it, create a f
 
 IPOS can be downloaded from [IPOS](http://portal.sbsoftware.ro/ipos/Releases/), and select the link that matches your client necessity.
 
-Open Ipos and enter only the password: `iposadm`, then click on Settings (a pop-up window will appear with "Retry" or "Cancel" and click on "Cancel").
+Open Ipos and enter only the password: `iposadm`, then click on Settings 
 
-Go to Application -> and modify (in Central Server we will input the IP server name of the office, for example: `10.5.6.180` we will select -> SQL Server Authentication and login -> `Ipos - BBCTech06` and Database -> `HQR`.
+![image_2024_04_05T09_49_31_745Z](https://github.com/BBCWiki/IPos/assets/165676245/f0b725a5-c2d1-4307-b176-2edb21391bff)
+
+>[!NOTE]
+   >
+   >a pop-up window will appear with "Retry" or "Cancel" and click on "Cancel".
+
+Go to Application -> and modify (in Central Server we will input the IP server name of the office, for example: `10.5.6.180` we will select -> SQL Server Authentication and login -> `ipos - BBCTech06` and Database -> `HQR`.
 
 Then -> test control and if everything is okay a pop-up window with 'OK' will appear.
 
+![image_2024_04_05T09_50_56_649Z](https://github.com/BBCWiki/IPos/assets/165676245/7afa7580-0096-4cac-8786-88edfaf30fca)
+
+
 Go to General -> and add Store Code and Cash Register and click on Initialize Store (multiple pop-up windows will appear and click 'OK' on all of them) and when a pop-up window appears with restart and close -> click on "Close".
+
 
 Then you will install SQL Server Studio with the location provided by them and wait for completion -> once completed click "Close" to start the SQL installation.
