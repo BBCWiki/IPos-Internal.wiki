@@ -34,4 +34,12 @@ Go to General -> and add Store Code and Cash Register and click on Initialize St
 ![image_2024_04_05T10_03_12_043Z](https://github.com/BBCWiki/IPos/assets/165676245/e2f61245-3969-49fd-bbdf-323cd2f5b03b)
 
 
-Then you will install SQL Server Studio with the location provided by them and wait for completion -> once completed click "Close" to start the SQL installation.
+Then you will install SQL Server Studio with the location provided by them and wait for completion -> once completed click "Close" to start the SQL installation. After everything is installed, you should get something like this : 
+
+![image_2024_04_05T13_36_06_947Z](https://github.com/BBCWiki/IPos/assets/165676245/de6f21ad-73c7-46a4-9002-77ad2559aa76)
+
+As the final step, go and login to IPOS with Username : 'ipos' and Password '1111'/'9999' and it should bring you in the same position like the photo bellow.
+
+![image_2024_04_05T13_38_13_765Z](https://github.com/BBCWiki/IPos/assets/165676245/67efc27e-2900-47e8-9173-bc8030753e79)
+
+
