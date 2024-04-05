@@ -64,10 +64,10 @@
    - Right-click on the Database → Restore Database → Select `Device` and add the backup file.
    - Create a new login with specified credentials and assign the "sysadmin" role in server properties.
 
-   
    >[!NOTE]
    >
    >Note: Once the process is finished, you need to reboot
+
 
 6. **Ipos Installation**:
    - Download from [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/).
