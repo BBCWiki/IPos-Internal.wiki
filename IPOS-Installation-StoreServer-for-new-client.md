@@ -1,4 +1,4 @@
-From the [Link](http://portal.sbsoftware.ro/ipos/Releases/Kit/), download the kit. 
+From the [Link](http://portal.sbsoftware.ro/ipos/Releases/Kit/), you can download the kit for the installation. 
 
  >[!NOTE]
    >
@@ -6,9 +6,16 @@ From the [Link](http://portal.sbsoftware.ro/ipos/Releases/Kit/), download the ki
 
 After downloading, create a folder named BBC on drive C -> within it, create a folder named SQL that will contain the kit.
 
-We release from the portal and download.
+>[!NOTE]
+   >
+   >in sql folder will be only the 4 extracted items like in the photo bellow.
 
-Open Ipos and enter only the password: `Iposadm`, then click on Settings (a pop-up window will appear with "Retry" or "Cancel" and click on "Cancel").
+![image_2024_04_05T09_45_54_598Z](https://github.com/BBCWiki/IPos/assets/165676245/c744a287-408e-4600-8b66-09b35c5ab3c1)
+
+
+IPOS can be downloaded from [IPOS](http://portal.sbsoftware.ro/ipos/Releases/), and select the link that matches your client necessity.
+
+Open Ipos and enter only the password: `iposadm`, then click on Settings (a pop-up window will appear with "Retry" or "Cancel" and click on "Cancel").
 
 Go to Application -> and modify (in Central Server we will input the IP server name of the office, for example: `10.5.6.180` we will select -> SQL Server Authentication and login -> `Ipos - BBCTech06` and Database -> `HQR`.
 
