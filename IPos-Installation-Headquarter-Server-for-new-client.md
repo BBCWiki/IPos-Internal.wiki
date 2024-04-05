@@ -54,8 +54,8 @@
 ![image_2024_04_03T14_09_24_044Z](https://github.com/BBCWiki/IPos/assets/164161230/a41f8fe2-200b-475c-b4a3-cd0917b995d9)
 
    - Finally, log in directly with:
-     - Username: `Admin`
-     - Password: `111`
+     - Username: `admin`
+     - Password: `1111`
   
    - into the Backoffice.
 
