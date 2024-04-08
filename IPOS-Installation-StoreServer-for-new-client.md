@@ -24,11 +24,11 @@ Open Ipos and enter only the password: `iposadm`, then click on Settings
    >
    >a pop-up window will appear with "Retry" or `Cancel` and click on `Cancel`.
 
-Go to Application -> and modify (in Central Server we will input the IP server name of the office, for example: `10.5.6.180` we will select -> SQL Server Authentication and login -> `ipos - BBCTech06` and Database -> `HQR`.
+Go to Application -> and modify (in Central Server we will the IP of the SEDE as server name, for example: `10.5.6.180` we will select -> SQL Server Authentication and login -> `ipos - BBCTech06` and Database -> `HQR`.
 
 ![image_2024_04_05T09_50_56_649Z](https://github.com/BBCWiki/IPos/assets/165676245/7afa7580-0096-4cac-8786-88edfaf30fca)
 
-Then -> test control and if everything is okay a pop-up window with `OK` will appear.
+Then -> test connection and if everything is okay a pop-up window with `OK` will appear.
 
 Go to General -> and add Store Code and Cash Register 
 
