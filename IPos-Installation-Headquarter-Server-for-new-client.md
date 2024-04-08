@@ -3,7 +3,7 @@
 1. **Download**: [Microsoft SQL Server](https://www.microsoft.com/en-us/Download/confirmation.aspx?id=101064).
 
 2. **Installation Procedure**:
-   - Download Microsoft SQL Edition using the provided link.
+   - Download Microsoft SQL Express Edition using the provided link.
    - Perform a custom installation and click on `Install`.
  
   ![image_2024_04_03T13_27_24_677Z](https://github.com/BBCWiki/IPos/assets/164161230/52f28ddc-dca2-4a03-812b-d913526afb29)
