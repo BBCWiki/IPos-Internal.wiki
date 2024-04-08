@@ -1,5 +1,5 @@
 ## How to Download what is necessary for the installation
-From the [Link](http://portal.sbsoftware.ro/ipos/Releases/Kit/), you can download the kit for the installation. 
+Here you can download the [kit](http://portal.sbsoftware.ro/ipos/Releases/Kit/) for the installation. 
 
  >[!NOTE]
    >
