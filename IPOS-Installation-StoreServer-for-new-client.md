@@ -3,7 +3,7 @@ From the [Link](http://portal.sbsoftware.ro/ipos/Releases/Kit/), you can downloa
 
  >[!NOTE]
    >
-   >You also need to download a zip file from: [https://www.7-zip.org/](https://www.7-zip.org/)
+   >You also need to download a zip file from: [https://www.7-zip.org/](https://www.7-zip.org/), to un-zip the download.
 
 IPOS can be downloaded from [IPOS](http://portal.sbsoftware.ro/ipos/Releases/), and select the link that matches your client necessity.
 ## Where to install
