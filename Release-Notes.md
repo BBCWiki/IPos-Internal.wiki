@@ -4,31 +4,30 @@
 
 ### Changes
 
-	-**BO -> Goods Redistribution: Added new fields and functionality**
+- **BO -> Goods Redistribution: Added new fields and functionality**
 
-	- added % sold, supplier name, supplier code, main (sale) price, ordered + loaded quantities from orders columns 
-on the left (by product).
+	- added % sold, supplier name, supplier code, main (sale) price, ordered + loaded quantities from orders columns on the left (by product).
 	- added ordered + loaded quantities on the right (by style).
 	- added totals for quantities and average for % sold below the left grid (by product).
 	- fixed calculation of totals for "in arrival from orders" (by product).
 	- added % sold by color on the right.
 	- sum the totals of sales if only sales is selected as a row type on the filter on the right (by style).
-	- block the user to move a specific product + style to another store if the destination store already has the 
-item in redistribution.
+	- block the user to move a specific product + style to another store if the destination store already has the item in redistribution.
 
 
-	-**BO -> Goods Flow -> Picking Lists** 
+- **BO -> Goods Flow -> Picking Lists** 
 	- added the feature for the user to view for each picking list the generated packing lists.
 	- Management of Picking List states - allow to generate a packing list only in state NEW
 
-	-**BO -> Goods Flow -> Incoming Documents**
+- **BO -> Goods Flow -> Incoming Documents**
 	- added the feature for the user to view for each entrance of goods the generated picking lists.
-	- In delivery documents details the user can only add Containers Type Packing Lists with the same destination
- as the delivery document or without destination
+	- In delivery documents details the user can only add Containers Type Packing Lists with the same destination as the delivery document or without destination
 
-	-**BO -> Goods Flow -> Outgoing Documents**
+- **BO -> Goods Flow -> Outgoing Documents**
         - Create containers without destinations type Packing lists from Entrance Goods
 
+### Fixes
+- Fixed a bug in which the generic article was losing its custom name upon saving an entrance of goods.
 
 ## Version 1.24.3.1 - Date 15/03/2024 
 
