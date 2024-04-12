@@ -1,6 +1,17 @@
 # Release Notes
 
-## Version 1.24.3.5 - Date 28/03/2024
+## Version 1.24.4.4 - Date 12/04/2024
+### Changes
+- **BO -> Reports A4 -> Ricevuto x classe x prezzo**
+
+    - Changed report to be able to see goods received even if not ordered or from entrances/orders made without a buyer plan.
+
+- **BO -> Active promotions**
+
+    - Added the possibility to see the price variations made for products in a specific day alongside the promotions on the active promotions form.
+
+
+## Version 1.24.4.0 - Date 28/03/2024
 
 ### Changes
 
