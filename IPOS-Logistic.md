@@ -56,14 +56,28 @@ There exists two types of boxes : (UDC & UDS)
 
 ## Processes
 
+
+
 ### Arrival of goods Process
 
-When the truck arrives, there's a list of products inside it. Creating a goods receipt based on this list initiates the workflow. Subsequently, jobs are generated for workers, who receive instructions on their devices.
 
-At the start of a job, the UDC (Unit Data Code) where the products will be placed needs to be scanned. Once that UDC is filled, another one is scanned, and this process continues until no more products need to be added. Only then are the UDCs transported to designated storage locations. Here, the location on the shelf (marked with a barcode) is scanned, and then the process is finalized.
+When the truck arrives, it brings with it a list of products. Initiating the workflow involves creating a goods receipt based on this list. Following this, jobs are generated for workers, who receive instructions on their devices.
 
-When the job is completed, the Logistic section in the BackOffice displays the UDCs with their respective quantities alongside their locations.
+At the beginning of each job, the UDC barcode is scanned and added to the box. Once the UDC is filled, another one is scanned, and this process continues until all products are accounted for. Only then are the UDCs transported to designated storage locations. Here, the shelf location (marked with a barcode) is scanned, finalizing the process.
+
+Upon completion of the job, the Logistic section in the BackOffice displays the UDCs along with their respective quantities and locations.
+
 
 ### Warehouse Movements Process
 
+
 ### Goods departures Process
+
+
+A Picking list is created with the desired products to be shipped to the destination, followed by the creation of jobs for workers to load the goods into UDSs. These UDSs are then loaded onto a truck and sent to the destination.
+
+At the start of a job on the terminal, the worker scans the destination UDS, then receives instructions on where to pick up the merchandise to be placed into it. Similar to the goods receiving process, when the UDS is filled, a new one is scanned, and the addition of products continues in this manner.
+
+Upon finishing scanning the necessary products for loading, the instructions will end, signaling to the user that the job is completed, prompting them to press the finish button.
+
+Upon job completion, in the Packing List section, new UDSs with the state 'NEW' will be created. The final step involves loading them onto the truck and creating the Outgoing document which includes the associated packing lists, to remove the products from the logistics stock and mark the packing lists as 'CLOSED'.
