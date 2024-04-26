@@ -14,7 +14,7 @@
   - [Goods Departures Process](#goods-departures-process)
 
 
-
+---
 ## Logistic Warehouse Format
 
 The logistics warehouse is divided into 3 zones:
@@ -23,6 +23,7 @@ The logistics warehouse is divided into 3 zones:
 2. Logistic area. (Where the products are stored)
 3. Goods dispatch area.
 
+---
 ## About Logistic area.
 
 This area is divided into : (Areas, Lanes, Bays and Locations).
@@ -34,6 +35,7 @@ This area is divided into : (Areas, Lanes, Bays and Locations).
 - Bay represents a specific column of shelves.
 - Location represents a specific position on a particular shelf (which is located on a bay/lane and in an area).
 
+---
 ## About boxes of products
 
 There exists two types of boxes : (UDC & UDS)
@@ -42,7 +44,9 @@ There exists two types of boxes : (UDC & UDS)
 
 - The UDS boxes are packing lists where the desired products to be delivered are listed.
 
+---
 ## About UDC Configuration
+
 
 ### UDC Type
 
@@ -50,6 +54,7 @@ There exists two types of boxes : (UDC & UDS)
 
 - Indivisible : UDCs of this type cannot be divided and contain products that must be handled or stored as whole units.
 
+---
 ### UDC Content
 
 - Single Size : UDCs of this type contain products of a single size or variant.
@@ -57,7 +62,7 @@ There exists two types of boxes : (UDC & UDS)
 - Multiple Products : UDCs of this type contain multiple distinct products.
 - Extra Products : UDCs of this type contain products not listed in the described goods receipt.
 
-
+---
 ## Processes
 
 
@@ -71,10 +76,10 @@ At the beginning of each job, the UDC barcode is scanned and added to the box. O
 
 Upon completion of the job, the Logistic section in the BackOffice displays the UDCs along with their respective quantities and locations.
 
-
+---
 ### Warehouse Movements Process
 
-
+---
 ### Goods departures Process
 
 
