@@ -3,12 +3,16 @@
 ## Table of Content
 
 - [Logistic Warehouse Format](#logistic-warehouse-format)
+- [About Logistic Area](#about-logistic-area)
+- [About Boxes of Products](#about-boxes-of-products)
+- [About UDC Configuration](#about-udc-configuration)
+  - [UDC Type](#udc-type)
+  - [UDC Content](#udc-content)
+- [Processes](#processes)
+  - [Arrival of Goods Process](#arrival-of-goods-process)
+  - [Warehouse Movements Process](#warehouse-movements-process)
+  - [Goods Departures Process](#goods-departures-process)
 
-- [Arrivals of goods](#arrivals-of-goods)
-
-- [Warehouse Movements](#warehouse-movements)
-
-- [Goods departures](#goods-departures)
 
 
 ## Logistic Warehouse Format
