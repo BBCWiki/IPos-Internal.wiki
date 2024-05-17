@@ -14,6 +14,10 @@ The latest version of the Android application can be found on our internal platf
 
 Download the Android application to your handheld device from [http://portal.sbsoftware.ro/ipos/Android/], using the first link available on this page, and initiate the downloaded installer.
 
+### Module Permissions
+
+Follow the instructions in this [link](https://github.com/BBCWiki/IPos-Private/blob/main/AndroidModules.md) to activate modules.
+
 ###  How to Verify Functionality
 Connect to IPOS using "iposadm" as the password, then press the `login` button. Finally, the menu will appear as shown in the image below:
 
@@ -31,4 +35,6 @@ Press the `Prova` button. Finally, the result should be presented in accordance 
 In the final step, after authentication with the ID "admin" and the corresponding password, the following interface should open:
 
 ![Interface](https://github.com/BBCWiki/IPos/assets/164161230/0ee823ec-82a7-4656-a432-b34d81b81498)
+
+
 
