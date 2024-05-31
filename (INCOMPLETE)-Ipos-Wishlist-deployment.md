@@ -54,7 +54,9 @@ If there are no errors, proceed to run the command to install the web applicatio
 
 `cmd /k IPosWishlist.deploy.cmd /y`
 
------------------------------------------------------- CONFIG
+Go to the folder where the website has been installed and edit the **appsettings.json** file with Notepad. Change the value of the parameter IposApiURI to the endpoint of which the **PromoEngine** Webservice (installed at the first step) is running on, and save.
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/b19669ca-7690-4095-9ff5-d5b582c300cd)
 
 ### Check Installation
 
@@ -78,3 +80,10 @@ In IIS, click on **IposWishlist** site on the left and double-click on **Authent
 
 Right-click on **Windows authentication** (**Autenticazione di Windows**) and select **Enable** (**Abilita**).
 
+Click on IposWishlist website on the right of the IIS window, and click **Explore Web site** (**Esplora sito web**) on the right side of IIS.
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/c2f3035b-bfb8-4ca0-8059-3c5be1d270e7)
+
+If configured correctly, the website should start.
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/8cd53860-924f-4fc3-ad29-29cd724f7bbb)
