@@ -12,7 +12,7 @@ Go to C:\inetpub\wwwroot\IposVision\v4 and create a folder named IposWishlist.
 
 Download and install the Microsoft .NET 6 Hosting bundle from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.31-windows-hosting-bundle-installer).
 
-Download the** IposWishlist.ZIP **archive from the [portal](http://portal.sbsoftware.ro/ipos/).
+Download the **IposWishlist.ZIP** archive from the [portal](http://portal.sbsoftware.ro/ipos/).
 
 Unarchive the contents of the file to **C:\BBC**.
 
