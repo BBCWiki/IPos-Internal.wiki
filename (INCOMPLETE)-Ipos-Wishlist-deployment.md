@@ -4,13 +4,31 @@
 
 Install the 3 WebServices used for iOS (PromoEngine, ContactsOData & PaymentTerminalOData). A guide of the installation can be found [here](https://github.com/BBCWiki/IPos-Internal/wiki/WS-Deployment).
 
-Go to C:\inetpub\wwwroot\IposVision\v4 and create a folder named IposWishlist.
+Go to C:\inetpub\wwwroot\ and create a folder named IposWishlist.
 
 ## 2. Install Ipos Wishlist
 
-### Download and configure
+### Preparation
 
-Download and install the Microsoft .NET 6 Hosting bundle from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-6.0.31-windows-hosting-bundle-installer).
+On Windows 10, open **Turn Windows Features on and off** (**Attiva o disattiva funzionalita di Windows**). Make sure the following features are enabled:
+
+- .NET Framework 4.8 Advanced Services -> Servizi WCF -> Attivazione HTTP
+- Internet Information Services -> Servizi Web -> Funzionalita HTTP comuni -> Reindirizzamento HTTP
+- Internet Information Services -> Servizi Web -> Sicurezza -> Autenticazione Windows
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/ef294776-0289-46e8-9190-22728cca94c6)
+
+Download and install the Microsoft .NET 3.1 Hosting bundle from [here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-aspnetcore-3.1.0-windows-hosting-bundle-installer).
+
+Open IIS, right-click on **Sites** (**Siti**) and select **Add Website** (**Aggiungi sito web**).
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/146ae9d9-8f93-4328-b411-0b726867a9b2)
+
+Set the name of the site to IposWishlist and select the content directory of the new created folder (**Go to C:\inetpub\wwwroot\IposWishlist**). On binding, set the type to **http** and select the port you want the app to work on.
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/b674dd11-3711-4ca3-a59e-6750609302a1)
+
+### Download and configure Ipos Wishlist
 
 Download the **IposWishlist.ZIP** archive from the [portal](http://portal.sbsoftware.ro/ipos/).
 
@@ -18,7 +36,7 @@ Unarchive the contents of the file to **C:\BBC**.
 
 Modify the **IPosWishlist.SetParameters** and configure the Site Name 
 
-`  <setParameter name="IIS Web Application Name" value="Default Web Site/IposVision/v4/IposWishlist" />`.
+`  <setParameter name="IIS Web Application Name" value="IposWishlist" />`.
 
 ![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/c39ad15d-7b43-428b-b54d-a2cab43e8d91)
 
@@ -36,6 +54,8 @@ If there are no errors, proceed to run the command to install the web applicatio
 
 `cmd /k IPosWishlist.deploy.cmd /y`
 
+------------------------------------------------------ CONFIG
+
 ### Check Installation
 
 Reopen IIS and check that the **IposWishlist site** is present.
@@ -48,7 +68,7 @@ Set the **Load User Profile** (**Carico profilo utente**) setting to **False** a
 
 ![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/9554e7b7-e491-4036-a140-208f057dd1f5)
 
-Select **Impostazioni predefinite pool di applicazioni** from the right, and set **Enable 32-bit apps** (*Attiva applicazioni a 32 bit**) to true.
+Select **Impostazioni predefinite pool di applicazioni** from the right, and set **Enable 32-bit apps** (**Attiva applicazioni a 32 bit**) to true.
 
 ![image](https://github.com/BBCWiki/IPos-Internal/assets/165671770/5ca73f1d-c9fe-4afb-9575-8954c6515b10)
 
