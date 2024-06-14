@@ -19,7 +19,7 @@
 ![Screenshot 2024-03-21 111420](https://github.com/BBCWiki/IPos/assets/164161230/51a2d81a-a381-4831-9c13-c9b5879ec0ef)
 
 
-3. **Deployment Process**
+3. **Release Process**
   
    - Navigate to the release folder.
    - Copy everything inside.
