@@ -17,7 +17,7 @@
 
 - After that `Click` on Product → Archive.
 
-### Deployment
+### Release Process
 
 **Via App Store**
 1. After it’s finished, a new window will appear. 
@@ -31,3 +31,10 @@
 2. Click on `Show` in Finder.
 3. Archive the file and put it on the client’s server.
 
+**In - House**
+  
+1.Navigate to the release folder.
+2.Copy everything inside.
+3.Paste the copied contents to \\10.5.6.114\wwwroot\IPOS\iOS\{Client Name}.
+4.Rename the files if necessary to match the updated version.
+5.Move the old version to the "Older Versions" directory.
