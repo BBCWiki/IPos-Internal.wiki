@@ -25,6 +25,7 @@
 <img width="638" alt="Screenshot 2024-07-05 144412" src="https://github.com/BBCWiki/IPos-Internal/assets/165676245/a7f93ad4-f5d2-45cb-affb-f08afe945292">
 
 - From **Riferimento all'applicazione** you have to copy the version and paste it into **Nome** as below.
+-After you set the version, do again the rpcodeure with pressing **CTRL+S** button. The key you take from the same path and the same password must be used too.
 ![image_2024_07_05T11_33_21_696Z](https://github.com/BBCWiki/IPos-Internal/assets/165676245/bb3db93f-e2a9-4cc7-94b2-febdad7cde95)
 
 - In the final you go back to **10.5.6.114\wwwroot\IPOS\Releases**, and copy the **IPOS** App Manifest, and paste in the same folder as 'clientname-tipulApplicatie(test,prod,sede etc)-IPOS'.
