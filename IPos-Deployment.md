@@ -1,4 +1,4 @@
-# Instructions for Updating the Application with MageUI
+# Instructions for Creating/Updating the Application with MageUI
 
 1. Open **MageUI.exe**
    
