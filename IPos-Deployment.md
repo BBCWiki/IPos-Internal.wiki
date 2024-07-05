@@ -40,7 +40,7 @@
 
 ![Releases Test](https://github.com/BBCWiki/IPos/assets/164161230/de14984c-a145-488b-86ab-d03b53a39cf6)
 
-#3. **Save and sign with certificate**
+# 3. **Save and sign with certificate**
 
    - Press CTRL-S to `Save`. In the SigninOptions press "..." and select the certificate "StorEvoShopXXXXXX.pfx" found in the release root
 
@@ -50,7 +50,7 @@
 
 ![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/9e5c71c2-370e-4be3-882e-bbcfe3477855)
 
-#4. **Update Application Manifest**
+# 4. **Update Application Manifest**
    
 - Go to [Application Reference] list option and "Select Manifest".  
 
@@ -68,7 +68,7 @@
 
 ![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/2987bb8b-b0ac-4ecc-8e2c-142df8946539)
 
-#5. **Save and resign** (same as step 3)
+# 5. **Save and resign** (same as step 3)
 
 **(Optional) Run installation**
    - Open and close **IPOS** 2 times and check that the version is updated
