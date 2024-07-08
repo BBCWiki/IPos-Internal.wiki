@@ -45,14 +45,13 @@
 
 ![Screenshot 2024-03-20 121415](https://github.com/BBCWiki/IPos/assets/164161230/eed5a03d-9a89-4b5e-8171-e717e845c70b)
 
-![Screenshot 2024-03-20 121337](https://github.com/BBCWiki/IPos/assets/164161230/e71a83b9-dc0f-4d43-8b4b-d4d5a974d87b)
-
+- Copy the version from **Application Refference** and paste it to the **Name** version.
 
 ![Screenshot 2024-03-20 121436](https://github.com/BBCWiki/IPos/assets/164161230/6f65175e-47ad-4a10-8575-c93e11ddf5d8)
 
 ![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/de165de6-0e9c-4f9b-abf8-f30b8e6eb32c)
 
-  - Go to [Name] list option and update the Version in General by setting the version to install (see in Application Reference)
+- In the end do again the signing method (CTRL+S) like you did at the beginning, with the same key+password.
 
 ![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/2987bb8b-b0ac-4ecc-8e2c-142df8946539)
 
