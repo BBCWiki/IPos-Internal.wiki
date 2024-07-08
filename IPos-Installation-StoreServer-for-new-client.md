@@ -5,6 +5,8 @@ Here you can download the [kit](http://portal.sbsoftware.ro/ipos/Releases/Kit/) 
    >
    >You also need to download a zip file from: [https://www.7-zip.org/](https://www.7-zip.org/), to un-zip the download.
 
+Create the IPOS manifest for a Store using this documentation [Negozi Manifest Creation](https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment)
+
 IPOS can be downloaded from [IPOS](http://portal.sbsoftware.ro/ipos/Releases/), and select the link that matches your client necessity.
 ## Where to install
 After downloading, create a folder named BBC on drive C -> within it, create a folder named SQL that will contain the kit.
