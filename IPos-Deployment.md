@@ -41,7 +41,7 @@
 
 ![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/9e5c71c2-370e-4be3-882e-bbcfe3477855)
 
-- Go to [Application Reference] list option and press "Select Manifest".  Choose the Ipos.exe.manifest from the folder relative to the version to be updated
+- Go to [Application Reference] list option and press "Select Manifest".  Choose the Ipos.exe.manifest from the relative folder of the version that has to be updated
 
 ![Screenshot 2024-03-20 121415](https://github.com/BBCWiki/IPos/assets/164161230/eed5a03d-9a89-4b5e-8171-e717e845c70b)
 
