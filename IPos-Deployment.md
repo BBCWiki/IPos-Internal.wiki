@@ -55,8 +55,6 @@
 
 ![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/2987bb8b-b0ac-4ecc-8e2c-142df8946539)
 
- - In the end do again the signing method (CTRL+S) like you did at the beginning, with the same key+password.
-
 **(Optional) Run installation**
    - Open and close **IPOS** 2 times and check that the version is updated
 
