@@ -12,25 +12,15 @@
 
 # 2. Create/Update the customer's **Manifest**
 
-## 2.1. Create customer's **Deployment Manifest**
+## 2.1. Create a manifest for a new client(Latest Version)
 
-- Press **Open a manifest file** button
+- Navigate to **\\10.5.6.114\wwwroot\IPOS\Releases** and duplicate **IPOS.application** file and rename it like **ClientName**-**PROD-SEDE/PROD-NEGOZI/TEST/CERTIFICZAIONE**-**IPOS**.application.
 
-- Search in **10.5.6.114\wwwroot\IPOS\Releases** the 'IPOS' App Manifest and drag it into the Mage App.
+- After this step is done, open **MAGEUI.exe** app and drag the new IPOS application into it. Go to **Deployment Options** tab and modify the location.(instead of IPOS, place the new name of the application. In my case was the SCORPIONBAY application for PROD-NEGOZI).
 
-![image_2024_07_05T11_17_41_810Z](https://github.com/BBCWiki/IPos-Internal/assets/165676245/d000e18b-a16a-4efc-91e9-05685e8f60ce)
-
-- Press **CTRL+S**, and find the TemporaryKey, as in the image below.
-- The password is identical to the password used by the 'ipos' user in SQL.
-<img width="638" alt="Screenshot 2024-07-05 144412" src="https://github.com/BBCWiki/IPos-Internal/assets/165676245/a7f93ad4-f5d2-45cb-affb-f08afe945292">
-
-- From **Riferimento all'applicazione** you have to copy the version and paste it into **Nome** as below.
-- After you set the version, do again the prcodeure with pressing **CTRL+S** button. The key you take from the same path and the same password must be used too.
-![image_2024_07_05T11_33_21_696Z](https://github.com/BBCWiki/IPos-Internal/assets/165676245/bb3db93f-e2a9-4cc7-94b2-febdad7cde95)
-
-- In the final you go back to **10.5.6.114\wwwroot\IPOS\Releases**, and copy the **IPOS** App Manifest, and paste in the same folder as 'clientname-tipulApplicatie(test,prod,sede etc)-IPOS'.
-![image_2024_07_05T11_36_02_560Z](https://github.com/BBCWiki/IPos-Internal/assets/165676245/fb969981-f24f-477e-addb-077d4d1e03a6)
-
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/9da8f623-cf35-47ad-aba9-55c2305d4bc9)
+ 
+ 
 
 
 ## 2.2. Edit customer's **Deployment Manifest**
