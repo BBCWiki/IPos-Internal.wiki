@@ -12,7 +12,7 @@
 
 # 2. Create/Update the customer's **Manifest**
 
-## 2.1. Create a manifest for a new client(Latest Version)
+## 2.1. Create a manifest for a new client(If you want to create a manifest, not updating one)
 
 - Navigate to **\\10.5.6.114\wwwroot\IPOS\Releases** and duplicate **IPOS.application** file and rename it like **ClientName**-**PROD-SEDE/PROD-NEGOZI/TEST/CERTIFICZAIONE**-**IPOS**.application.
 
@@ -28,7 +28,7 @@
 
 
 
-## 2.2. Update manifest for an existing client
+## 2.2. Update manifest for an existing client (Only if you want to update an existing manifest)
    - Open deployment manifest specific for the environment to Update: Ipos-< Customer >-< Environment >.application (with Drag and drop on MageUI)
 
 ![Mageui](https://github.com/BBCWiki/IPos/assets/164161230/0b314807-51fc-46c4-b138-66ac1b9550aa)
