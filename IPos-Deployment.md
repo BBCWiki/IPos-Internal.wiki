@@ -39,8 +39,6 @@
 
 ![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos-Internal/assets/164161230/0fb211a5-5fbb-4c70-bc93-ca0f44764b6c)
 
-![IPOSapplication](https://github.com/BBCWiki/IPos/assets/164161230/804cac28-5144-420f-9ecf-a9266dfb5122)
-
 ![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/9e5c71c2-370e-4be3-882e-bbcfe3477855)
 
 - Go to [Application Reference] list option and "Select Manifest".  
