@@ -20,9 +20,6 @@
 
 ![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/9da8f623-cf35-47ad-aba9-55c2305d4bc9)
 
-- Press **CTRL+S** to save the modifications. You will have to select a file for the saving and a password. The fille (KEY) will be found in this path ; **\\10.5.6.114\wwwroot\IPOS\Releases** and you will select the key. For the password, it is the same as the SQL ipos password. After that, you press ok, and that's it.
-
-![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/a3274d90-75e8-48ff-b65d-e0b19f722a78)
 
 
 
