@@ -22,7 +22,7 @@
 
 - Press **CTRL+S** to save the modifications. You will have to select a file for the saving and a password. The fille (KEY) will be found in this path ; **\\10.5.6.114\wwwroot\IPOS\Releases** and you will select the key. For the password, it is the same as the SQL ipos password. After that, you press ok, and that's it.
 
-![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/c5383ec3-d089-437a-b2d6-e3552dc31c70)
+<img width="256" alt="Screenshot 2024-07-08 163438" src="https://github.com/BBCWiki/IPos-Internal/assets/165676245/04314ce5-54b7-43f9-99f6-f7ef35fd080e">
 
 
 
