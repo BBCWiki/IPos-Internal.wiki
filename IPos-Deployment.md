@@ -20,6 +20,11 @@
 
 ![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/9da8f623-cf35-47ad-aba9-55c2305d4bc9)
 
+- Press **CTRL+S** to save the modifications. You will have to select a file for the saving and a password. The fille (KEY) will be found in this path ; **\\10.5.6.114\wwwroot\IPOS\Releases** and you will select the key. For the password, it is the same as the SQL ipos password. After that, you press ok, and that's it.
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/c5383ec3-d089-437a-b2d6-e3552dc31c70)
+
+
 
 
 
@@ -30,9 +35,7 @@
 
 ![Releases Test](https://github.com/BBCWiki/IPos/assets/164161230/de14984c-a145-488b-86ab-d03b53a39cf6)
 
-# 3. **Save and sign with certificate**
-
-   - Press CTRL-S to `Save`. In the SigninOptions press "..." and select the certificate "StorEvoShopXXXXXX.pfx" found in the release root
+- Press CTRL-S to `Save`. In the SigninOptions press "..." and select the certificate "StorEvoShopXXXXXX.pfx" found in the release root
 
 ![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos-Internal/assets/164161230/0fb211a5-5fbb-4c70-bc93-ca0f44764b6c)
 
@@ -40,8 +43,6 @@
 
 ![Screenshot 2024-03-20 121250](https://github.com/BBCWiki/IPos/assets/164161230/9e5c71c2-370e-4be3-882e-bbcfe3477855)
 
-# 4. **Update Application Manifest**
-   
 - Go to [Application Reference] list option and "Select Manifest".  
 
 ![Screenshot 2024-03-20 121337](https://github.com/BBCWiki/IPos/assets/164161230/e71a83b9-dc0f-4d43-8b4b-d4d5a974d87b)
@@ -58,7 +59,6 @@
 
 ![Screenshot 2024-03-20 121526](https://github.com/BBCWiki/IPos/assets/164161230/2987bb8b-b0ac-4ecc-8e2c-142df8946539)
 
-# 5. **Save and resign** (same as step 3)
-
 **(Optional) Run installation**
    - Open and close **IPOS** 2 times and check that the version is updated
+
