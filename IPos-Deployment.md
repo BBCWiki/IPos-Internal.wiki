@@ -19,11 +19,14 @@
 - After this step is done, open **MAGEUI.exe** app and drag the new IPOS application into it. Go to **Deployment Options** tab and modify the location.(instead of IPOS, place the new name of the application. In my case was the SCORPIONBAY application for PROD-NEGOZI).
 
 ![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/9da8f623-cf35-47ad-aba9-55c2305d4bc9)
- 
- 
+
+- Press **CTRL+S** to save the modifications. You will have to select a file for the saving and a password. The fille (KEY) will be found in this path ; **\\10.5.6.114\wwwroot\IPOS\Releases** and you will select the key. For the password, it is the same as the SQL ipos password. After that, you press ok, and that's it.
+
+![image](https://github.com/BBCWiki/IPos-Internal/assets/165676245/a3274d90-75e8-48ff-b65d-e0b19f722a78)
 
 
-## 2.2. Edit customer's **Deployment Manifest**
+
+## 2.2. Update manifest for an existing client
    - Open deployment manifest specific for the environment to Update: Ipos-< Customer >-< Environment >.application (with Drag and drop on MageUI)
 
 ![Mageui](https://github.com/BBCWiki/IPos/assets/164161230/0b314807-51fc-46c4-b138-66ac1b9550aa)
