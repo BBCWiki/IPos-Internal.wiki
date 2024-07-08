@@ -70,6 +70,7 @@
 
 
 6. **Ipos Installation**:
+   - Create the IPOS manifest using this documentation : [https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment](https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment)
    - Download from [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/).
    - Install using password "iposadm".
    - Connect the application strings to the new SQL server created.
