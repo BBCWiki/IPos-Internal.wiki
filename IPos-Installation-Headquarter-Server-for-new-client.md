@@ -64,7 +64,9 @@
 
 5. **Configuration on SQL Server Configuration Manager**:
    - Expand SQL Server Network Configuration → Protocols for IPOs → TCP/IP.
-   - Set TCP port to 1433.
+   - Search the enabled IP
+   - Set TCP port to 1433. (also to the IPALL(down in the page))
+   - Set IP Address to the IP of the RemoteDesktop 
    - Restart SQL Server (IPOS) service.
    - Configure Windows Defender Firewall to allow traffic on port 1433.
 
