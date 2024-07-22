@@ -31,4 +31,6 @@ Under the **_Cost Revenue Centers (Centri di Costo)_** the user can also add, re
 
 ![image](https://github.com/user-attachments/assets/c9b69a34-3dec-45a6-822b-9635a8527e57)
 
+The Cost Revenue Centers will be as well created under the company selected on the main page.
+
 ![image](https://github.com/user-attachments/assets/546f7392-88ed-4218-b110-774d448224f3)
