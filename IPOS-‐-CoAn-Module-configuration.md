@@ -5,6 +5,8 @@ Define the permission for the CoAn (Analytic Accounting) module by executing the
 `insert into SecuritySystemPermissions (OID, Name, Description, CategoryId)
 	values (NEWID(), 'navBarItemAnalyticAccountability', 'Accounting --> Analytic Accounting', 3)`
 
+The permission can be associated then to the desired user roles which need to use the module.
+
 After this has been done, (re)start IPOS and the Analytic Accounting (Contabilità Analitica) module will be available under the Accounting (Contabilità) menu inside Back Office.
 
 ![image](https://github.com/user-attachments/assets/f85b96ba-7108-4d29-8614-4137ba0585dc)
