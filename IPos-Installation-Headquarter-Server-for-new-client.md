@@ -61,16 +61,6 @@
   
    - into the Backoffice.
 
-5. **SQL Server Configuration**:
-   - Enter the credentials.
-   - Right-click on the Database → Restore Database → Select `Device` and add the backup file.
-   - Create a new login with specified credentials and assign the "sysadmin" role in server properties.
-
-   >[!NOTE]
-   >
-   >Note: Once the process is finished, you need to reboot
-
-
 6. **Ipos Installation**:
    - Create the IPOS manifest using this documentation : [https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment](https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment)
    - Download from [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/).
