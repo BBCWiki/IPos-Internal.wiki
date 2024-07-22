@@ -30,3 +30,5 @@ The user can add, edit or remove accounts.
 Under the **_Cost Revenue Centers (Centri di Costo)_** the user can also add, remove or edit currently existing Cost Centers.
 
 ![image](https://github.com/user-attachments/assets/c9b69a34-3dec-45a6-822b-9635a8527e57)
+
+![image](https://github.com/user-attachments/assets/546f7392-88ed-4218-b110-774d448224f3)
