@@ -38,6 +38,8 @@
 3. **Download SQL Server Management Studio (SSMS)**:
    
    - Enter the credentials.
+   
+   - Go to RemoteDesktop 10.5.6.156 (the password can be found in the keepas), update the ipos from the desktop to the latest version, login with user:admin and the general password for the fashion clients. After this is done, make sure that the Database HQR version is the latest one, backup it, and put it on the RemoteDesktop where you are initialising the new client.
 
    - Right-click on Database ⭢ Restore Database ⭢ Select Device, then on the three dots next to it, add the file with the backup where it was saved.
 
