@@ -61,7 +61,7 @@
   
    - into the Backoffice.
 
-6. **Ipos Installation**:
+5. **Ipos Installation**:
    - Create the IPOS manifest using this documentation : [https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment](https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment)
    - Download from [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/).
    - Install using password "iposadm".
@@ -69,7 +69,7 @@
    - Create a new license and add it to the license code.
    - Log in as administrator (Username: Admin, Password: 1111 or 9999) in Backoffice.
 
-7. **Configuration on SQL Server Configuration Manager**:
+6. **Configuration on SQL Server Configuration Manager**:
    - Expand SQL Server Network Configuration → Protocols for IPOs → TCP/IP.
    - Set TCP port to 1433.
    - Restart SQL Server (IPOS) service.
