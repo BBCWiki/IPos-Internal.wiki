@@ -68,7 +68,7 @@
    - Set TCP port to 1433. (also to the IPALL(down in the page))
    - Set IP Address to the IP of the RemoteDesktop 
    - Restart SQL Server (IPOS) service.
-   - Configure Windows Defender Firewall to allow traffic on port 1433.
+   - Configure Windows Defender Firewall to allow traffic on port 1433. (WindowsDefenderFirewall -> Advanced settings -> Inbound Rules -> NewRule -> Check 'Port' oprion -> Set 1433 as 'Specifical local ports' -> set name to 'ipos' in the end)
 
 
 # Company and Store Configuration at Headquarters
