@@ -36,3 +36,7 @@ Under the **_Cost Revenue Centers (Centri di Costo)_** the user can also add, re
 The Cost Revenue Centers will be as well created under the company selected on the main page.
 
 ![image](https://github.com/user-attachments/assets/546f7392-88ed-4218-b110-774d448224f3)
+
+### Creating movements
+
+Accounting Movements can be created, edited or removed as well, by entering on the **_Accounting Movements (Movimenti Contabili)_**. Movements of the type Budget (BDG) can also be massively imported through an Excel file (similar to the process of Import Products), by selecting **_Import Budget_**.
