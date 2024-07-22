@@ -35,7 +35,7 @@
 
 - Complete the installation.
 
-3. **Download SQL Server Management Studio (SSMS)**:
+3. **Download SQL Server Management Studio (SSMS) + Database backup and restoring**:
    
    - Enter the credentials.
    
@@ -47,8 +47,9 @@
 
    - Then, under Server Roles, select: `sysadmin`.
 
-4. **Backup Transfer**:
-   - Start by accessing the portal: [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/) from the client's associated file.
+4. **IPOS Installation**:
+   - Create the IPOS manifest using this documentation : [https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment](https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment)
+   - Download from [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/).
    - After installation, connect to settings using the password: `iposadm`.
    - In Application, select the 3 strings and modify them with the new data from the created SQL.
    - Subsequently, generate a new license. The generated license is added to the -> License Code.
@@ -61,15 +62,7 @@
   
    - into the Backoffice.
 
-5. **Ipos Installation**:
-   - Create the IPOS manifest using this documentation : [https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment](https://github.com/BBCWiki/IPos-Internal/wiki/IPos-Deployment)
-   - Download from [http://portal.sbsoftware.ro/ipos/Releases/](http://portal.sbsoftware.ro/ipos/Releases/).
-   - Install using password "iposadm".
-   - Connect the application strings to the new SQL server created.
-   - Create a new license and add it to the license code.
-   - Log in as administrator (Username: Admin, Password: 1111 or 9999) in Backoffice.
-
-6. **Configuration on SQL Server Configuration Manager**:
+5. **Configuration on SQL Server Configuration Manager**:
    - Expand SQL Server Network Configuration → Protocols for IPOs → TCP/IP.
    - Set TCP port to 1433.
    - Restart SQL Server (IPOS) service.
