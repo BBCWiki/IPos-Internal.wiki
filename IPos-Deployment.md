@@ -14,7 +14,7 @@
 
 ## 2.1. Create a manifest for a new client(If you want to create a manifest, not updating one)
 
-- Navigate to **\\10.5.6.114\wwwroot\IPOS\Releases** and duplicate **IPOS.application** file and rename it like **ClientName**-**PROD-SEDE/PROD-NEGOZI/TEST/CERTIFICZAIONE**-**IPOS**.application.
+- Navigate to **\\\10.5.6.114\wwwroot\IPOS\Releases** and duplicate **IPOS.application** file and rename it like **ClientName**-**PROD-SEDE/PROD-NEGOZI/TEST/CERTIFICZAIONE**-**IPOS**.application.
 
 - After this step is done, open **MAGEUI.exe** app and drag the new IPOS application into it. Go to **Deployment Options** tab and modify the location.(instead of IPOS, place the new name of the application. In my case was the SCORPIONBAY application for PROD-NEGOZI).
 
