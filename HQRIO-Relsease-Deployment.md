@@ -29,3 +29,25 @@ To release the latest version of HQRIO, follow these steps:
 
 
 # How to Deploy HQRIO
+
+To deploy HQRIO, follow these steps:
+
+1. **Connect to SQL Server**:
+   - Use SQL Server 2012 to connect to the following:
+     ```
+     10.5.6.156,1433
+     ```
+   - **Username**: `ipos`
+   - **Password**: Use the default password for SQL.
+
+2. **Search for HQRIO Database**:
+   - Locate the `HQRIO` database in the SQL Server.
+
+3. **Create a Backup**:
+   - Create a backup of the HQRIO database using the following format:
+     ```
+     HQRIOyyyymmdd
+     ```
+
+4. **Restore the Backup**:
+   - Restore the backup to your desired location.
