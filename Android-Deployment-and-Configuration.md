@@ -16,7 +16,16 @@ Download the Android application to your handheld device from [http://portal.sbs
 
 ### Module Permissions
 
-Follow the instructions in this [link](https://github.com/BBCWiki/IPos-Private/blob/main/AndroidModules.md) to activate modules.
+Follow the instructions to activate modules:
+
+For activating the Logistic Module use this 👍 For activating the Logistic Module use this :
+insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobileLogistics','Logistics Mobile Module',6)
+
+For activating the MobilePos Module use this :
+insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobilePOS','POS Mobile Module',6)
+
+For activating the ProductContainer Module use this :
+insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobileProductContainer','Product Container Mobile Module',6)
 
 ###  How to Verify Functionality
 Connect to IPOS using "iposadm" as the password, then press the `login` button. Finally, the menu will appear as shown in the image below:
