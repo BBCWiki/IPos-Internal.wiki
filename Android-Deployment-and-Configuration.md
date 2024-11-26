@@ -18,13 +18,16 @@ Download the Android application to your handheld device from [http://portal.sbs
 
 Follow the instructions to activate modules:
 
-For activating the Logistic Module use this 👍 For activating the Logistic Module use this :
+For activating the Logistic Module use this  :
+
 insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobileLogistics','Logistics Mobile Module',6)
 
 For activating the MobilePos Module use this :
+
 insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobilePOS','POS Mobile Module',6)
 
 For activating the ProductContainer Module use this :
+
 insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobileProductContainer','Product Container Mobile Module',6)
 
 ###  How to Verify Functionality
