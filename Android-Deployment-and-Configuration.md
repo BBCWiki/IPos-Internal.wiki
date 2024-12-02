@@ -20,15 +20,15 @@ Follow the instructions to activate modules:
 
 For activating the Logistic Module use this  :
 
-insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobileLogistics','Logistics Mobile Module',6)
+insert into SecuritySystemPermissions (OID,Name,Description,CategoryId) Values (NEWID(),'mobileLogistics','Logistics Mobile Module',6)
 
 For activating the MobilePos Module use this :
 
-insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobilePOS','POS Mobile Module',6)
+insert into SecuritySystemPermissions (OID,Name,Description,CategoryId) Values (NEWID(),'mobilePOS','POS Mobile Module',6)
 
 For activating the ProductContainer Module use this :
 
-insert into SecuritySystemPermissions (Name,Description,CategoryId) Values ('mobileProductContainer','Product Container Mobile Module',6)
+insert into SecuritySystemPermissions (OID,Name,Description,CategoryId) Values (NEWID(),'mobileProductContainer','Product Container Mobile Module',6)
 
 ###  How to Verify Functionality
 Connect to IPOS using "iposadm" as the password, then press the `login` button. Finally, the menu will appear as shown in the image below:
