@@ -66,6 +66,8 @@ Run the **SCHEDULED OPERATION** "IposUpdater", created during the installation o
 
 Check the installation status by following the log: "IPOS.Updater.TraceYyyy_mm_dd" with the path: "C:\BBC\Logs\yyyy_mm\IPOS.Updater".
 
+Do not forget to create the windows user iposservice and the sql user iposservice as well
+
 #### 2.5 Verifying Web Services Functionality
 
 To verify the current version of the WebService, open the browser and enter the address: "http://localhost/IposVision/v4/PromoEngine/api/Version/GetVersion" in the "Search" bar, and the current version of the WS should be displayed as shown in the image below.
