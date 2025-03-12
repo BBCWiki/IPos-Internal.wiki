@@ -4,7 +4,7 @@
 
 ### 1 IIS (Internet Information Services)
 
-Download the archive "WebServiceInstaller.7z" from the address http://portal.sbsoftware.ro/ipos/Android/ and extract it to the "C:\BBC" directory of the store. 
+Download the archive "WebServiceInstaller.7z" from the address http://portal.sbsoftware.ro/ipos/Android/Releases/ and extract it to the "C:\BBC" directory of the store. 
 
 Within the extracted directory, please run "MasterInstall Win10,Win8 x64" ( x86 for Windows 10, 32-bit ) **WITH ADMINISTRATOR PRIVILEGES**. 
 
