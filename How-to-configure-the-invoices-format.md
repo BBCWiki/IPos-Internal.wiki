@@ -1,6 +1,23 @@
-# InvoiceNumberRules – Used to set the rules for progressives.
+# InvoiceNumberRules – New Method for Setting Invoice Formats
 
-## Invoice Number Rules Table
+## Introduction
+This is the **new method** for setting the invoice format.  
+Previously, the invoice format was determined by the following parameters in **Store Setup**:
+- **InvoiceNumberFormat** – For regular invoices  
+- **CreditNoteNumberFormat** – For return invoices  
+- **TaxFreeInvoiceNumberFormat** – For tax-free invoices  
+
+From now on, we have the **Invoice Number Rules Table**, where invoice formats will be configured based on multiple criteria, as detailed below.
+
+For clients who previously used the **Store Setup parameters** to configure the invoice format, starting from the version where we introduce the **Invoice Number Rules Table** (1.2412.1.0), the table will be populated with the formats used until now.  
+- It will **take the format from the respective parameters** as a default.  
+- If no parameters were previously set, the default format will be:  
+  **`{StoreCode}{Progressive}`**  
+- If **only** the **InvoiceNumberFormat** parameter was filled in (as is the case for most clients), then return invoices, tax-free invoices, and back-office invoices will **all** follow the format specified by the **InvoiceNumberFormat** parameter.
+
+---
+
+## **Invoice Number Rules Table**
 
 | InvoiceNumberRuleId | DocumentType | IsLegalPerson | DeliveryRegion | ProgressiveName | InvoiceNumberFormat      | ProgressiveCharCount |
 |---------------------|-------------|--------------|---------------|----------------|------------------------|----------------------|
@@ -12,7 +29,7 @@
 
 ---
 
-## Column Explanation (Columns marked with * are mandatory)
+## **Column Explanation (Columns marked with * are mandatory)**
 
 ### **\*DocumentType**  
 Specifies the type of sale, which can be:
