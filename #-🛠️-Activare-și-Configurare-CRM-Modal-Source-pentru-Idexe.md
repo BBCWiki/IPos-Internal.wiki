@@ -58,9 +58,9 @@ Fiecare `VoucherGenerator` trebuie asociat unei promoții cu următoarele setăr
 | **Effect Voucher Generator**| Selectează generatorul respectiv       |
 | **Promo Type**              | Saldi                                  |
 | **Card Type**               | Loyality Idexe *(creează-l dacă lipsește)* |
-| **Minimum Trigger Value**   | 30                                     |
+| **Minimum Trigger Value**   | 30  – pentru vouchere valorice          |
 | **Contains All Products**   | true                                   |
-| **Apply Effect Multiple Times** | true                             |
+| **Apply Effect Multiple Times** | true   – pentru vouchere valorice      |
 
 ---
 
