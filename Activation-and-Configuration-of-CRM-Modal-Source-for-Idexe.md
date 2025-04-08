@@ -34,14 +34,16 @@ Set the following parameters in the system:
 
 Create one **`VoucherGenerator`** for each voucher value.
 
+Repository Type must be: MODAL SOURCE.
+
 ### ✅ Prefix format:
 - `MDS5` – for fixed value vouchers  
 - `MDS10%`, `MDS15%` – for percentage-based vouchers
 
 ### Configuration:
 
-- Set `Discount Percentage` – for percentage-based vouchers  
-- Set `Discount Value` – for fixed value vouchers  
+- Set Cathegory `Discount Percentage` – for percentage-based vouchers  
+- Set Cathegory `Discount Value` – for fixed value vouchers  
 - In the **Redemption** tab:
   - Check `Validity Period = Specified by a promotion or redemption`  
 - `Cumulative = false` – for percentage vouchers  
