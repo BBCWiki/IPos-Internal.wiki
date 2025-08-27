@@ -53,7 +53,7 @@ Then save, and the report is ready to be used from the On-Demand Reports menu.
 
 <img width="989" height="391" alt="image" src="https://github.com/user-attachments/assets/cc413eb9-89e9-492f-b260-17ff2411b285" />
 
-#### Altering the GAMMA view for export
+### Altering the GAMMA view for export
 
 Inside the previously mentioned folder, there is another folder named GAMMA. Inside it you will find a SQL script which will change the way we export these payments using the new financing gift cards to export as payment type code "ABBONAUMENTO". Just open it and execute it in the Headquarters server.
 
