@@ -3,8 +3,8 @@
 ## Configuring the Voucher Generators
 
 For using the Abbonaumento feature, 2 types of Voucher Generators need to be created:
-1. 12 Months
-2. 24 Months
+*1.* 12 Months
+*2.* 24 Months
 
 ### Configuration of Voucher Generators and usage of financing.
 The Voucher Generators will be of type Multi-Uso (Economic Gift Card, with Financial Redemption Type). A product needs to be created for each one of them.
