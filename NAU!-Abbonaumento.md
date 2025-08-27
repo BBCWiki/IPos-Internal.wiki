@@ -10,9 +10,11 @@ For using the Abbonaumento feature, 2 types of Voucher Generators need to be cre
 The Voucher Generators will be of type Multi-Uso (Economic Gift Card, with Financial Redemption Type). A product needs to be created for each one of them.
 The Code of the Voucher Generators should start with "FIN", as all the code after the "FIN" will be exported as the Contract Type (in this case 12M for 12 Months and 24M for 24 Months). The respective product should be associated with each one of them.
 The payment method of the vouchers will be "GIFT CARD".
+
 <img width="679" height="789" alt="image" src="https://github.com/user-attachments/assets/f1c9d528-7708-4364-8d40-db8662e446d9" />
 
 The Voucher Generators should be scalable, so they can be partially used.
+
 <img width="647" height="439" alt="image" src="https://github.com/user-attachments/assets/3165c4ea-1c7c-4d06-a797-7f6ed01db259" />
 
 Also, the Financing (Finanziamento) payment method should be enabled in order to use this feature.
@@ -27,6 +29,7 @@ After the voucher generators are created, the user can sell, using the POS Modul
 <img width="1159" height="751" alt="image" src="https://github.com/user-attachments/assets/106c5f38-b291-49b7-bd23-31b0467b6a02" />
 
 The user will choose the type of contract and input its value. Then, when choosing the payment method, the user needs to select Financing ("FINANZIAMENTO"), and input the first and last names of the contract owner, as well as the contract number, then complete the payment.
+
 <img width="593" height="357" alt="image" src="https://github.com/user-attachments/assets/67604caf-eee1-4327-b671-97ae8c33692f" />
 
 #### 2. Using the financing contract.
