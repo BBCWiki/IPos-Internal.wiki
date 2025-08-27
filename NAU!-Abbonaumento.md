@@ -47,6 +47,7 @@ After a work order has been created and sent to the POS module for payment, the 
 The .sql file will need to be executed on the NAU Headquarters which will create the procedure and send an UpdateCommand to the stores so it will be created there as well.
 For the layout to be associated and seen on the On-Demand Reports, go in BackOffice -> Dynamic Reports -> Report Editor and add a new record.
 Give it a name, select the newly created NAU.Report_Abbonaumento procedure as Stored Procedure and link the .xlsx file found in the previously mentioned folder as its Template file path (Load Template file), and associate it to its desired role.
+
 <img width="1210" height="125" alt="image" src="https://github.com/user-attachments/assets/ec3ce3ad-e218-43f4-ba0e-eb8346ecde45" />
 Then save, and the report is ready to be used from the On-Demand Reports menu.
 
