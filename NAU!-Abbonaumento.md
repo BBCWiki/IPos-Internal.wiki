@@ -24,7 +24,7 @@ Also, the Financing (Finanziamento) payment method should be enabled in order to
 #### 1. Creating a contract
 After the voucher generators are created, the user can sell, using the POS Module, from the vouchers menu, one of the 2 types of financing.
 
-**⚠ A contact with fidelity card is required to be added BEFORE the adding of the voucher in the shopping cart**
+**⚠ A contact with fidelity card is required to be added BEFORE the adding of the financing in the shopping cart**
 
 <img width="1159" height="751" alt="image" src="https://github.com/user-attachments/assets/106c5f38-b291-49b7-bd23-31b0467b6a02" />
 
