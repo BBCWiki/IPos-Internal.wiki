@@ -42,7 +42,7 @@ After a work order has been created and sent to the POS module for payment, the 
 
 #### Creating the report xlsx layout and stored procedure
 
-2 files, an SQL stored procedure and the Excel layout of the report are located inside the folder \\10.5.6.251\smb_truenas\Sviluppo\Projects\IPOS\Clients\NAU\Abbonaumento.
+2 files, an SQL stored procedure and the Excel layout of the report are located inside the folder \\\10.5.6.251\smb_truenas\Sviluppo\Projects\IPOS\Clients\NAU\Abbonaumento.
 
 The .sql file will need to be executed on the NAU Headquarters which will create the procedure and send an UpdateCommand to the stores so it will be created there as well.
 For the layout to be associated and seen on the On-Demand Reports, go in BackOffice -> Dynamic Reports -> Report Editor and add a new record.
