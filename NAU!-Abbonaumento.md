@@ -1,5 +1,18 @@
 # NAU! Abbonaumento
 
+#### POS Payment Types
+2 new POS Payment Types will be created:
+- one for the creating the financing
+- one for using the generated voucher as a payment type
+
+For the  first one, we will name it "ABBONAUMENTO", use the code "CR" and category "BANK".
+
+<img width="575" height="370" alt="image" src="https://github.com/user-attachments/assets/9c90a7f8-843f-4e73-a470-482f060d57a8" />
+
+For the second one, we will name it "BUONO ABBONAUMENTO", use the code "VCHFIN" and category "VOUCHER".
+
+<img width="570" height="367" alt="image" src="https://github.com/user-attachments/assets/960f362e-970b-46ac-a351-29c6029836b7" />
+
 ## Configuring the Voucher Generators
 
 For using the Abbonaumento feature, 2 types of Voucher Generators need to be created, one for each type of contract:
@@ -9,15 +22,13 @@ For using the Abbonaumento feature, 2 types of Voucher Generators need to be cre
 ### Configuration of Voucher Generators and usage of financing.
 The Voucher Generators will be Financial Gift Cards.
 The Code of the Voucher Generators should be FIN12M for 12 Months and FIN24M for 24 Months.
-The payment method of the vouchers will be "GIFT CARD".
+The payment method of the vouchers will be "BUONO ABBONAUMENTO", the previously created POS Payment type.
 
-<img width="679" height="789" alt="image" src="https://github.com/user-attachments/assets/025a40c1-683e-4242-b1ac-31bc40c57e1b" />
+<img width="679" height="790" alt="image" src="https://github.com/user-attachments/assets/ec230611-ad0e-4131-8cb6-d6d038771a1e" />
 
 The Voucher Generators should be scalable, so they can be partially used.
 
 <img width="647" height="439" alt="image" src="https://github.com/user-attachments/assets/3165c4ea-1c7c-4d06-a797-7f6ed01db259" />
-
-Also, the Financing (Finanziamento) payment method should be enabled in order to use this feature.
 
 ### Using the feature
 
@@ -28,7 +39,7 @@ After the voucher generators are created, the user can sell, using the POS Modul
 
 <img width="1159" height="751" alt="image" src="https://github.com/user-attachments/assets/106c5f38-b291-49b7-bd23-31b0467b6a02" />
 
-The user will choose the type of contract and input its value. Then, when choosing the payment method, the user needs to select Financing ("FINANZIAMENTO"), and input the first and last names of the contract owner, as well as the contract number, then complete the payment.
+The user will choose the type of contract and input its value. Then, when choosing the payment method, the user needs to select the first created payment type "ABBONAUMENTO", and input the first and last names of the contract owner, as well as the contract number, then complete the payment.
 
 <img width="593" height="357" alt="image" src="https://github.com/user-attachments/assets/67604caf-eee1-4327-b671-97ae8c33692f" />
 
@@ -36,7 +47,7 @@ The user will choose the type of contract and input its value. Then, when choosi
 
 After the contact has been created, a Gift Card will be printed and can be used as payment for the financing. It can be used for a maximum of 4 work orders, and only 24 hours after it has been issued.
 
-After a work order has been created and sent to the POS module for payment, the previously generated gift card can be used multiple times to pay the maximum 4 work orders created, by choosing the "BUONI" payment method and inputting its barcode.
+After a work order has been created and sent to the POS module for payment, the previously generated gift card can be used multiple times to pay the maximum 4 work orders created, by choosing the "BUONO ABBONAUMENTO" payment method and inputting its barcode.
 
 ### Configuration of On-Demand Report
 
