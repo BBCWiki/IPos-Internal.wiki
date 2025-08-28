@@ -7,11 +7,11 @@ For using the Abbonaumento feature, 2 types of Voucher Generators need to be cre
 2. 24 Months-long contract
 
 ### Configuration of Voucher Generators and usage of financing.
-The Voucher Generators will be of type Multi-Uso (Economic Gift Card, with Financial Redemption Type). A product needs to be created for each one of them.
-The Code of the Voucher Generators should start with "FIN", as all the code after the "FIN" will be exported as the Contract Type (in this case 12M for 12 Months and 24M for 24 Months). The respective product should be associated with each one of them.
+The Voucher Generators will be Financial Gift Cards.
+The Code of the Voucher Generators should be FIN12M for 12 Months and FIN24M for 24 Months.
 The payment method of the vouchers will be "GIFT CARD".
 
-<img width="679" height="789" alt="image" src="https://github.com/user-attachments/assets/f1c9d528-7708-4364-8d40-db8662e446d9" />
+<img width="679" height="789" alt="image" src="https://github.com/user-attachments/assets/025a40c1-683e-4242-b1ac-31bc40c57e1b" />
 
 The Voucher Generators should be scalable, so they can be partially used.
 
@@ -52,9 +52,3 @@ Give it a name, select the newly created NAU.Report_Abbonaumento procedure as St
 Then save, and the report is ready to be used from the On-Demand Reports menu.
 
 <img width="989" height="391" alt="image" src="https://github.com/user-attachments/assets/cc413eb9-89e9-492f-b260-17ff2411b285" />
-
-### Altering the GAMMA view for export
-
-Inside the previously mentioned folder, there is another folder named GAMMA. Inside it you will find a SQL script which will change the way we export these payments using the new financing gift cards to export as payment type code "ABBONAUMENTO". Just open it and execute it in the Headquarters server.
-
-<img width="622" height="98" alt="image" src="https://github.com/user-attachments/assets/37ee0536-e858-45f6-bb6a-9d69e41c4ed5" />
