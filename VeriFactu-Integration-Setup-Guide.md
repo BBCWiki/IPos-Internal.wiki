@@ -93,7 +93,7 @@ This confirms that:
 
 ### **Example Test Environment Output**
 
-<img width="426" height="803" alt="Screenshot 2025-11-26 104857" src="https://github.com/user-attachments/assets/17d3313d-d52f-417b-b1e8-909fcaa83195" />
+<img width="426" height="803" alt="Screenshot 2025-11-26 104857" src="https://github.com/user-attachments/assets/f051bd65-faea-48c6-acd8-90ec4b813c72" />
 
 - Invoice found  
 - Issuer NIF correctly displayed  
