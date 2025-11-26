@@ -93,7 +93,8 @@ This confirms that:
 
 ### **Example Test Environment Output**
 
-*(Screenshot reference provided by AEAT TEST environment)*
+![Image](https://github.com/user-attachments/assets/cc833186-9f6a-4726-8b8e-32a55b8fe10b)
+
 
 - Invoice found  
 - Issuer NIF correctly displayed  
