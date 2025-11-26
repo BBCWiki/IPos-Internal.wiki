@@ -61,3 +61,51 @@ For VeriFactu to work correctly, the following must be configured:
 - ✔ `IsVeriFactuEnabled = true`  
 - ✔ Store country set to **Spain (ES)**  
 - ✔ `VeriFactuEnvironment` = `Test` or `Prod`
+
+
+## 4. Testing VeriFactu Integration
+
+Once all parameters are correctly configured, you can test the integration.
+
+### **How to test:**
+
+1. **Perform a sale transaction** in the POS so the system generates an invoice.
+2. On the printed receipt, a **VeriFactu QR code** should appear automatically.
+3. **Scan the QR code** using any smartphone camera or QR scanner.
+4. The device will open an AEAT page showing the validation result.
+
+### **Expected result in TEST mode:**
+
+You should see a page similar to this:
+
+- A header indicating you're in the **AEAT TEST environment**
+- A message such as **“Invoice found”**
+- The issuer’s NIF  
+- The invoice number  
+- The date of issue  
+- The amount  
+- Confirmation that AEAT has a record of an invoice with identical characteristics
+
+This confirms that:
+- The invoice was correctly signed,
+- The data was successfully transmitted,
+- AEAT processed the information.
+
+### **Example Test Environment Output**
+
+*(Screenshot reference provided by AEAT TEST environment)*
+
+- Invoice found  
+- Issuer NIF correctly displayed  
+- Invoice number matches the one printed  
+- Amount and date are correct  
+- Notice at the top: *“This invoice has been checked in the AEAT TEST environment. It is not a validation in a real environment.”*
+
+---
+
+## 5. Final Notes
+
+- In **Test mode**, AEAT does not store invoices permanently. It only validates the format and signature.  
+- In **Prod mode**, invoices are officially registered with the Spanish Tax Agency.  
+- Always verify that the QR code resolves correctly before switching the environment to Production.
+
